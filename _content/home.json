@@ -1,0 +1,20 @@
+{
+  "en": {
+    "title": "Terrion Games | Couples games & date night ideas",
+    "description": "Find a date night game for two. Play Love Marble on one phone, try conversation starters or plan a date at home or on a trip.",
+    "ideas": "Date ideas", "heading": "Date night ideas", "more": "More date ideas", "moreGames": "More games",
+    "faq":"FAQ", "questions":"Common questions", "open":"Draw a question", "again":"Next question",
+    "promptTitle":"A question for two", "all":"See all 12 questions", "guide":"Read the guide",
+    "detail":"Explore the game", "homeLabel":"Terrion Games home",
+    "location":"Cheonan, South Korea", "play":"Play together", "galleryAlt":["Two heart characters on the board","The board and the roll button","Card pack selection","Question and action cards","Themed packs"]
+  },
+  "ko": {
+    "title": "테리온 게임즈 | 커플 게임과 데이트 아이디어",
+    "description": "휴대폰 한 대로 즐기는 커플 보드게임 러브마블을 만나 보세요. 집 데이트와 여행에서 둘이 바로 해볼 수 있는 게임과 대화 질문도 준비했어요.",
+    "ideas":"데이트 아이디어", "heading":"오늘의 데이트 아이디어", "more":"다른 데이트 아이디어", "moreGames":"다른 게임",
+    "faq":"자주 묻는 질문", "questions":"자주 묻는 질문", "open":"질문 뽑기", "again":"다음 질문",
+    "promptTitle":"둘이 나눌 질문", "all":"질문 12개 모두 보기", "guide":"가이드 읽기",
+    "detail":"게임 자세히 보기", "homeLabel":"테리온 게임즈 홈",
+    "location":"대한민국 천안시", "play":"둘이 함께 즐겨 보세요", "galleryAlt":["보드 위의 하트 캐릭터","주사위 버튼과 보드판","카드 팩 선택 화면","질문과 행동 카드","테마별 카드 팩"]
+  }
+}

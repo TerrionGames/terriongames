@@ -1,401 +1,175 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;500&family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="./css/lovemarble.css">
-    <link rel="canonical" href="https://terriongames.com/lovemarble.html">
-
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CR1631KVER"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-    
-      gtag('config', 'G-CR1631KVER');
-    </script>
-    <title>Love Marble - The Ultimate Couples Game</title>
-    <meta name="description" content="An offline couples board game for 2 players on 1 device. Roll the dice, complete sweet missions, and build intimacy. Available on App Store and Google Play.">
-    
-    <link rel="icon" type="image/png" href="images/icon.png">
-    <link rel="apple-touch-icon" href="images/icon.png">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://terriongames.com/lovemarble.html">
-
-    <link rel="alternate" hreflang="x-default" href="https://terriongames.com/lovemarble.html" />
-    <link rel="alternate" hreflang="en" href="https://terriongames.com/lovemarble.html" />
-    <link rel="alternate" hreflang="ko" href="https://terriongames.com/lovemarble_ko.html" />
-    <link rel="alternate" hreflang="ja" href="https://terriongames.com/lovemarble_ja.html" />
-    <link rel="alternate" hreflang="zh-TW" href="https://terriongames.com/lovemarble_zh-TW.html" />
-    <link rel="alternate" hreflang="th" href="https://terriongames.com/lovemarble_th.html" />
-    <link rel="alternate" hreflang="vi" href="https://terriongames.com/lovemarble_vi.html" />
-    <link rel="alternate" hreflang="hi" href="https://terriongames.com/lovemarble_hi.html" />
-    <link rel="alternate" hreflang="id" href="https://terriongames.com/lovemarble_id.html" />
-    <link rel="alternate" hreflang="fr" href="https://terriongames.com/lovemarble_fr.html" />
-    <link rel="alternate" hreflang="de" href="https://terriongames.com/lovemarble_de.html" />
-    <link rel="alternate" hreflang="es-ES" href="https://terriongames.com/lovemarble_es-ES.html" />
-    <link rel="alternate" hreflang="es-MX" href="https://terriongames.com/lovemarble_es-MX.html" />
-    <link rel="alternate" hreflang="pt-BR" href="https://terriongames.com/lovemarble_pt-BR.html" />
-    <link rel="alternate" hreflang="it" href="https://terriongames.com/lovemarble_it.html" />
-    <link rel="alternate" hreflang="ru" href="https://terriongames.com/lovemarble_ru.html" />
-    <link rel="alternate" hreflang="tr" href="https://terriongames.com/lovemarble_tr.html" />
-
-    
-    <meta property="og:title" content="Love Marble - The Ultimate couplesBoard Game">
-    <meta property="og:description" content="Spark your romance with the ultimate board game for couples! 16 languages supported. 100% private & no server required.">
-    <meta property="og:image" content="https://terriongames.com/images/banner.jpg">
-    
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Love Marble - Spark the Romance">
-    <meta name="twitter:description" content="The best board game for couples. Roll the dice and start your journey now!">
-    <meta name="twitter:image" content="https://terriongames.com/images/banner.jpg">
-
-
-    
-    <script type="application/ld+json">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Love Marble | Offline couples board game for one phone | Terrion Games</title>
+<meta name="description" content="Love Marble is an offline board game for two people sharing one phone. Take turns rolling the dice to discover questions, playful dares and rewards.">
+<meta name="theme-color" content="#130b27">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="https://terriongames.com/lovemarble.html">
+<link rel="alternate" hreflang="en" href="https://terriongames.com/lovemarble.html">
+<link rel="alternate" hreflang="ko" href="https://terriongames.com/lovemarble_ko.html">
+<link rel="alternate" hreflang="ja" href="https://terriongames.com/lovemarble_ja.html">
+<link rel="alternate" hreflang="zh-TW" href="https://terriongames.com/lovemarble_zh-TW.html">
+<link rel="alternate" hreflang="es-ES" href="https://terriongames.com/lovemarble_es-ES.html">
+<link rel="alternate" hreflang="es-MX" href="https://terriongames.com/lovemarble_es-MX.html">
+<link rel="alternate" hreflang="pt-BR" href="https://terriongames.com/lovemarble_pt-BR.html">
+<link rel="alternate" hreflang="fr" href="https://terriongames.com/lovemarble_fr.html">
+<link rel="alternate" hreflang="de" href="https://terriongames.com/lovemarble_de.html">
+<link rel="alternate" hreflang="it" href="https://terriongames.com/lovemarble_it.html">
+<link rel="alternate" hreflang="ru" href="https://terriongames.com/lovemarble_ru.html">
+<link rel="alternate" hreflang="tr" href="https://terriongames.com/lovemarble_tr.html">
+<link rel="alternate" hreflang="vi" href="https://terriongames.com/lovemarble_vi.html">
+<link rel="alternate" hreflang="th" href="https://terriongames.com/lovemarble_th.html">
+<link rel="alternate" hreflang="id" href="https://terriongames.com/lovemarble_id.html">
+<link rel="alternate" hreflang="hi" href="https://terriongames.com/lovemarble_hi.html">
+<link rel="alternate" hreflang="x-default" href="https://terriongames.com/lovemarble.html">
+<link rel="alternate" type="application/json" title="Terrion Games catalog" href="/games.json">
+<link rel="icon" href="/assets/terrion.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/images/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Terrion Games">
+<meta property="og:title" content="Love Marble | Offline couples board game for one phone | Terrion Games">
+<meta property="og:description" content="Love Marble is an offline board game for two people sharing one phone. Take turns rolling the dice to discover questions, playful dares and rewards.">
+<meta property="og:url" content="https://terriongames.com/lovemarble.html">
+<meta property="og:image" content="https://terriongames.com/assets/marble-night.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "LoveMarble",
-    "operatingSystem": "iOS, Android",
-    "applicationCategory": "GameApplication",
-    "genre": "Board Game",
-    "publisher": {
-        "@type": "Organization",
-        "name": "Terrion Games"  // 👈 개발사 이름 추가!
+      "@type": "Organization",
+      "@id": "https://terriongames.com/#studio",
+      "name": "Terrion Games",
+      "url": "https://terriongames.com/",
+      "email": "contact@terriongames.com"
     },
-    "image": "https://terriongames.com/icon.png", // 👈 게임 로고나 썸네일 URL 필수 추가!
-    "offers": {
+    {
+      "@type": "WebSite",
+      "@id": "https://terriongames.com/#website",
+      "url": "https://terriongames.com/",
+      "name": "Terrion Games",
+      "publisher": {
+        "@id": "https://terriongames.com/#studio"
+      }
+    },
+    {
+      "@type": [
+        "MobileApplication",
+        "VideoGame"
+      ],
+      "@id": "https://terriongames.com/lovemarble.html#app",
+      "name": "Love Marble",
+      "url": "https://terriongames.com/lovemarble.html",
+      "description": "Love Marble is an offline board game for two people sharing one phone. Take turns rolling the dice to discover questions, playful dares and rewards.",
+      "applicationCategory": "GameApplication",
+      "genre": "Board game",
+      "operatingSystem": [
+        "iOS",
+        "Android"
+      ],
+      "numberOfPlayers": {
+        "@type": "QuantitativeValue",
+        "value": 2
+      },
+      "gamePlatform": [
+        "iOS",
+        "Android"
+      ],
+      "publisher": {
+        "@id": "https://terriongames.com/#studio"
+      },
+      "image": "https://terriongames.com/images/icon.png",
+      "downloadUrl": [
+        "https://apps.apple.com/app/id6758433860",
+        "https://play.google.com/store/apps/details?id=com.terriongames.lovemarble"
+      ],
+      "offers": {
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "USD",
-        "description": "Base game (Sweet Pack) is 100% free. Premium expansion packs and Lifetime Free Pass ($9.9) available via in-app purchase."
+        "description": "Free to download · Optional in-app purchases"
+      },
+      "alternateName": [
+        "러브마블",
+        "ラブマーブル"
+      ],
+      "screenshot": [
+        "https://terriongames.com/images/en/screen_01.jpg",
+        "https://terriongames.com/images/en/screen_02.jpg",
+        "https://terriongames.com/images/en/screen_03.jpg",
+        "https://terriongames.com/images/en/screen_04.jpg",
+        "https://terriongames.com/images/en/screen_05.jpg"
+      ]
     },
-    "description": "A local, offline couples board game played by two people on one device. Roll the dice, land on cards, and complete romantic missions and questions. No server connection required.",
-    "inLanguage": ["en", "ko", "ja", "zh-TW", "de", "fr", "es-ES", "es-MX", "pt-BR", "hi", "id", "it", "ru", "tr", "vi", "th"],
-    "url": "https://terriongames.com/lovemarble.html"
+    {
+      "@type": "WebPage",
+      "@id": "https://terriongames.com/lovemarble.html#webpage",
+      "url": "https://terriongames.com/lovemarble.html",
+      "name": "Love Marble | Offline couples board game for one phone",
+      "isPartOf": {
+        "@id": "https://terriongames.com/#website"
+      },
+      "inLanguage": "en",
+      "description": "Love Marble is an offline board game for two people sharing one phone. Take turns rolling the dice to discover questions, playful dares and rewards.",
+      "mainEntity": {
+        "@id": "https://terriongames.com/lovemarble.html#app"
+      }
     }
-    </script>
-    <script>
-    document.addEventListener("DOMContentLoaded", function() {
-        // 무한 루프 방지
-        if (sessionStorage.getItem('lang_redirected')) {
-            return;
-        }
-
-        // 전체 언어 코드 가져오기 (예: 'es-mx', 'ko-kr', 'en-us')
-        var fullLang = (navigator.language || navigator.userLanguage).toLowerCase();
-        // 앞의 두 글자만 추출 (예: 'es', 'ko', 'en')
-        var shortLang = fullLang.substring(0, 2);
-        
-        // 영어(en) 유저면 리다이렉트 안 함
-        if (shortLang === 'en') return;
-
-        var targetPage = '';
-
-        // 1. 스페인어 정밀 타겟팅 (es-ES vs es-MX)
-        if (shortLang === 'es') {
-            // 스페인 본토(es-es) 접속자만 es-ES로 보냄
-            if (fullLang === 'es-es') {
-                targetPage = 'lovemarble_es-ES.html';
-            } 
-            // 멕시코(es-mx), 아르헨티나(es-ar), 미국 스페인어(es-us) 등 나머지는 전부 es-MX로 통일
-            else {
-                targetPage = 'lovemarble_es-MX.html';
-            }
-        } 
-        // 2. 포르투갈어 (브라질)
-        else if (shortLang === 'pt') {
-            targetPage = 'lovemarble_pt-BR.html';
-        }
-        // 3. 중국어 (대만/홍콩 번체)
-        else if (shortLang === 'zh') {
-            targetPage = 'lovemarble_zh-TW.html';
-        }
-        // 4. 나머지 11개 일반 국가들
-        else {
-            var supportedLangs = ['ko', 'ja', 'th', 'vi', 'hi', 'id', 'fr', 'de', 'it', 'ru', 'tr'];
-            if (supportedLangs.includes(shortLang)) {
-                targetPage = 'lovemarble_' + shortLang + '.html';
-            }
-        }
-
-        // 타겟 페이지가 매핑되었으면 즉시 이동
-        if (targetPage) {
-            sessionStorage.setItem('lang_redirected', 'true');
-            window.location.replace('./' + targetPage);
-        }
-    });
-    </script>
+  ]
+}</script>
+<script defer src="/assets/site.js"></script>
 </head>
-<body>
-
-    <nav class="nav-bar">
-        <a href="./index.html" class="back-link">&lt; TERRION Home</a>
-        <div class="nav-logo">TERRION</div>
-    </nav>
-
-    <header class="hero">
-        <div class="hero-content">
-            <h1 class="game-title">Love <span>Marble</span></h1>
-            <p style="font-size: 1.2rem; color: var(--text-secondary);">Roll the dice. Spark the romance.</p>
-            
-            <div id="hero-banner-area" class="img-container">
-                <span class="alt-text">Main Banner Loading...</span>
-            </div>
-
-            <a href="#download" id="hero-down-btn" class="btn">Play Now</a>
-        </div>
-    </header>
-
-    <section class="section" style="padding-left:0; padding-right:0;">
-        <h2 class="section-title"><span>In-Game Preview</span></h2>
-        <p style="text-align: center; margin-bottom: 30px; color: var(--text-secondary); font-family: 'Fira Code', monospace;">
-            <span class="pc-msg">&lt; Click Arrows to Scroll &gt;</span>
-            <span class="mobile-msg">Swipe left to explore -></span>
-        </p>
-        
-        <div class="gallery-wrapper">
-            <button class="scroll-btn" onclick="scrollGallery(-1)">&#10094;</button>
-            
-            <div id="screenshot-gallery">
-                </div>
-            
-            <button class="scroll-btn" onclick="scrollGallery(1)">&#10095;</button>
-        </div>
-    </section>
-
-    <section class="section">
-        <h2 class="section-title"><span>Card Packs Collection</span></h2>
-        <div class="feature-grid">
-            <div class="feature-card" style="border-top: 3px solid #ff9ecd;">
-                <h3 style="color: #ff9ecd;">🍭 SWEET</h3> <span class="subtitle">Romantic Spark</span> <p>Remember that first-date flutter? Dive into sweet talk and romantic touches!</p>
-            </div>
-            <div class="feature-card" style="border-top: 3px solid #ff0055;">
-                <h3 style="color: #ff0055;">🔥 HOT</h3> <span class="subtitle">Turning up the Heat</span> <p>Is it getting a bit warm in here? Prepare for heart-pounding questions.</p>
-            </div>
-            <div class="feature-card" style="border-top: 3px solid #bd00ff;">
-                <h3 style="color: #bd00ff;">🌶️ SPICY</h3> <span class="subtitle">Tonight's Fantasy</span> <p>There’s no sleeping tonight! Unlock your deepest desires.</p>
-            </div>
-             <div class="feature-card" style="border-top: 3px solid #ffd700;">
-                <h3 style="color: #ffd700;">🍽️ FULL COURSE</h3> <span class="subtitle">The Ultimate Experience</span> <p>Can't decide? Why not have it all! The complete Love Marble journey.</p>
-            </div>
-             <div class="feature-card" style="border-top: 3px solid #555;">
-                <h3 style="color: #aaa;">📦 Pandora's Box</h3> <span class="subtitle">Dangerous Secrets</span> <p>Some truths are tempting... Dare to open the box of taboo topics?</p>
-            </div>
-             <div class="feature-card" style="border-top: 3px solid #fff;">
-                <h3 style="color: #fff;">💍 Wedding Quiz</h3> <span class="subtitle">Ready for Forever</span> <p>From finances to kids and values—take this realistic compatibility test!</p>
-            </div>
-             <div class="feature-card" style="border-top: 3px solid #00ff9d;">
-                <h3 style="color: #00ff9d;">🏡 Married Pack</h3> <span class="subtitle">Reigniting the Spark</span> <p>Break the routine and rediscover the romance!</p>
-            </div>
-             <div class="feature-card" style="border-top: 3px solid #00f2ff;">
-                <h3 style="color: #00f2ff;">✈️ Romantic Getaway</h3> <span class="subtitle">Unforgettable Nights</span> <p>Spice up your travel nights with romantic missions.</p>
-            </div>
-             <div class="feature-card" style="border-top: 3px solid #ff3333;">
-                <h3 style="color: #ff3333;">⚡ All-Action Pack</h3> <span class="subtitle">Less talk, more touch!</span> <p>100% dares and physical missions. Skip the small talk!</p>
-            </div>
-             <div class="feature-card" style="border-top: 3px solid #ff8800;">
-                <h3 style="color: #ff8800;">⚖️ Would You Rather</h3> <span class="subtitle">Option A vs Option B?</span> <p>A collection of dilemma cards. Spark endless conversation.</p>
-            </div>
-        </div>
-    </section>
-
-    <section id="download" class="download-section">
-        <h2 style="font-size: 2.5rem; margin-bottom: 20px; font-weight: 900;">Ready to Play?</h2>
-        <p style="margin-bottom: 40px; color: var(--text-secondary); font-size: 1.1rem;">Available on iOS & Android</p>
-        
-        <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 20px; align-items: center;">
-            
-            <a href="#" id="ios-link-btn" class="store-btn">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" alt="Download on the App Store">
-            </a>
-    
-            <a href="#" id="android-link-btn" class="store-btn">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play">
-            </a>
-    
-        </div>
-    </section>
-
-    <style>
-        .store-btn {
-            display: inline-block;
-            transition: transform 0.3s ease;
-            /* overflow: hidden;  <-- SVG는 자체 모양이 있어서 굳이 안 잘라도 됩니다 */
-        }
-        .store-btn:hover {
-            transform: scale(1.05);
-            filter: drop-shadow(0 0 15px rgba(255,255,255,0.3));
-        }
-        
-        .store-btn img {
-            height: 60px; /* 두 버튼 높이 강제 통일 */
-            width: auto;  /* 비율 유지 */
-            display: block; /* 하단 미세한 여백 제거 */
-        }
-    </style>
-
-    <footer>
-        <div class="lang-links">
-            <a href="./lovemarble.html">English</a>
-            <a href="./lovemarble_ko.html">한국어</a>
-            <a href="./lovemarble_ja.html">日本語</a>
-            <a href="./lovemarble_zh-TW.html">繁體中文</a>
-            <a href="./lovemarble_es-ES.html">Español (ES)</a>
-            <a href="./lovemarble_es-MX.html">Español (MX)</a>
-            <a href="./lovemarble_pt-BR.html">Português (BR)</a>
-            <a href="./lovemarble_fr.html">Français</a>
-            <a href="./lovemarble_de.html">Deutsch</a>
-            <a href="./lovemarble_it.html">Italiano</a>
-            <a href="./lovemarble_ru.html">Русский</a>
-            <a href="./lovemarble_tr.html">Türkçe</a>
-            <a href="./lovemarble_vi.html">Tiếng Việt</a>
-            <a href="./lovemarble_th.html">ไทย</a>
-            <a href="./lovemarble_id.html">Bahasa Indonesia</a>
-            <a href="./lovemarble_hi.html">हिन्दी</a>
-        </div>
-        &copy; 2026 TERRION Games. <br>
-        Developed by Ian & Zonk.
-    </footer>
-
-    <script>
-    (function(){
-        // 1. 유저 기기 판별 (iPhone, iPad, iPod, Mac)
-        var isAppleDevice = /iPad|iPhone|iPod|Macintosh/i.test(navigator.userAgent);
-        if (isAppleDevice) {
-            var androidBtn = document.getElementById("android-link-btn");
-            if (androidBtn) androidBtn.remove();
-        }
-
-        // GA4 이벤트 전송 후 페이지를 이동시키는 안전 장치 함수
-        function sendEventAndRedirect(e, eventName, locationInfo) {
-            e.preventDefault();
-            var targetUrl = e.currentTarget.href;
-            if (typeof gtag === 'function') {
-                gtag('event', eventName, {
-                    'app_name': 'lovemarble',
-                    'button_location': locationInfo
-                });
-            }
-            setTimeout(function() {
-                if(targetUrl && targetUrl !== '#' && !targetUrl.startsWith('javascript')) {
-                    window.location.href = targetUrl;
-                }
-            }, 300);
-        }
-
-        function bind(id, eventName, locationInfo) {
-            var el = document.getElementById(id);
-            if (el) el.addEventListener('click', function(e){ sendEventAndRedirect(e, eventName, locationInfo); });
-        }
-
-        bind('index-ios-btn','click_appstore','index_page');
-        bind('index-android-btn','click_googleplay','index_page');
-        bind('ios-link-btn','click_appstore','detail_page');
-        bind('android-link-btn','click_googleplay','detail_page');
-    })();
-        // ========================================================
-        // [1] 링크 설정: 여기에 스토어 주소를 넣으세요!
-        // ========================================================
-        const LINK_CONFIG = {
-            // 예시: "https://apps.apple.com/app/id12345678"
-            ios: "https://apps.apple.com/app/id6758433860",     
-            
-            // 예시: "https://play.google.com/store/apps/details?id=com.terrion.lovemarble"
-            android: "https://play.google.com/store/apps/details?id=com.terriongames.lovemarble"  
-        };
-
-        // ========================================================
-        // [2] 이미지 설정: 파일명을 적으세요 (images 폴더 기준)
-        // ========================================================
-        const IMG_CONFIG = {
-            folder: "./images/en/", 
-            banner: "banner.jpg",   
-            screenshots: [
-                "screen_01.jpg",
-                "screen_02.jpg",
-                "screen_03.jpg",
-                "screen_04.jpg",
-                "screen_05.jpg"
-            ]
-        };
-
-
-        // ========================================================
-        // [3] 시스템 로직 (PC 스크롤 + 링크 적용)
-        // ========================================================
-        
-        // 갤러리 스크롤 함수 (화살표 버튼용)
-        function scrollGallery(direction) {
-            const gallery = document.getElementById('screenshot-gallery');
-            const scrollAmount = 400; // 한 번 클릭할 때 스크롤되는 양
-            if (gallery) {
-                gallery.scrollBy({ left: direction * scrollAmount, behavior: 'smooth' });
-            }
-        }
-
-        document.addEventListener("DOMContentLoaded", () => {
-            
-            // --- A. 링크 적용 ---
-            const iosBtn = document.getElementById('ios-link-btn');
-            const androidBtn = document.getElementById('android-link-btn');
-            const heroBtn = document.getElementById('hero-down-btn');
-
-            if (LINK_CONFIG.ios !== "#") {
-                if(iosBtn) iosBtn.href = LINK_CONFIG.ios;
-                // 상단 Play Now 버튼은 iOS 우선 (원하면 android로 변경 가능)
-                //if(heroBtn) heroBtn.href = LINK_CONFIG.ios; 
-            }
-            if (LINK_CONFIG.android !== "#") {
-                if(androidBtn) androidBtn.href = LINK_CONFIG.android;
-            }
-
-            // --- B. 이미지 로드 (이전과 동일) ---
-            const bannerArea = document.getElementById('hero-banner-area');
-            if(bannerArea && IMG_CONFIG.banner) {
-                const img = document.createElement('img');
-                img.src = IMG_CONFIG.folder + IMG_CONFIG.banner;
-                img.className = 'fill-img';
-                img.alt = "Main Banner";
-                img.onload = () => img.classList.add('loaded');
-                bannerArea.appendChild(img);
-            }
-
-            const gallery = document.getElementById('screenshot-gallery');
-            if(gallery && IMG_CONFIG.screenshots.length > 0) {
-                IMG_CONFIG.screenshots.forEach((fileName, index) => {
-                    const itemDiv = document.createElement('div');
-                    itemDiv.className = 'screenshot-item';
-                    const img = document.createElement('img');
-                    img.src = IMG_CONFIG.folder + fileName;
-                    img.className = 'fill-img';
-                    img.alt = `Screenshot ${index + 1}`;
-                    img.onload = () => img.classList.add('loaded');
-                    img.onerror = () => {
-                        console.warn("이미지 로드 실패:", img.src);
-                        itemDiv.innerHTML = `<span class="alt-text">[ ${fileName} Not Found ]</span>`;
-                    };
-                    itemDiv.appendChild(img);
-                    gallery.appendChild(itemDiv);
-                });
-            }
-
-            // --- C. 안내 메시지 PC/Mobile 분기 ---
-            const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
-            const pcMsg = document.querySelector('.pc-msg');
-            const mobileMsg = document.querySelector('.mobile-msg');
-            
-            if(isMobile) {
-                if(pcMsg) pcMsg.style.display = 'none';
-            } else {
-                if(mobileMsg) mobileMsg.style.display = 'none';
-            }
-        });
-    </script>
+<body class="game" data-game="lovemarble">
+<header><div class="wrap top"><a class="brand" href="/" aria-label="Terrion Games home">
+    <img src="/assets/terrion.svg" alt="" width="42" height="42"><span>Terrion Games</span></a>
+    <nav><a href="/lovemarble.html">Love Marble</a><a href="/lovemarble.html#how">How to play</a><a href="/#ideas">Date ideas</a><a href="/lovemarble.html#faq">FAQ</a></nav>
+    <details class="picker"><summary aria-label="Language · English"><svg aria-hidden="true" class="i i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span>English</span><svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="popup"><a lang="en" hreflang="en" href="/lovemarble.html" aria-current="page">English</a><a lang="ko" hreflang="ko" href="/lovemarble_ko.html">한국어</a><a lang="ja" hreflang="ja" href="/lovemarble_ja.html">日本語</a><a lang="zh-TW" hreflang="zh-TW" href="/lovemarble_zh-TW.html">繁體中文</a><a lang="es-ES" hreflang="es-ES" href="/lovemarble_es-ES.html">Español (ES)</a><a lang="es-MX" hreflang="es-MX" href="/lovemarble_es-MX.html">Español (MX)</a><a lang="pt-BR" hreflang="pt-BR" href="/lovemarble_pt-BR.html">Português (BR)</a><a lang="fr" hreflang="fr" href="/lovemarble_fr.html">Français</a><a lang="de" hreflang="de" href="/lovemarble_de.html">Deutsch</a><a lang="it" hreflang="it" href="/lovemarble_it.html">Italiano</a><a lang="ru" hreflang="ru" href="/lovemarble_ru.html">Русский</a><a lang="tr" hreflang="tr" href="/lovemarble_tr.html">Türkçe</a><a lang="vi" hreflang="vi" href="/lovemarble_vi.html">Tiếng Việt</a><a lang="th" hreflang="th" href="/lovemarble_th.html">ไทย</a><a lang="id" hreflang="id" href="/lovemarble_id.html">Bahasa Indonesia</a><a lang="hi" hreflang="hi" href="/lovemarble_hi.html">हिन्दी</a></div></details>
+    <details class="small-nav"><summary aria-label="Love Marble Home"><svg aria-hidden="true" class="i i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary><div class="popup"><a href="/lovemarble.html">Love Marble</a><a href="/lovemarble.html#how">How to play</a><a href="/#ideas">Date ideas</a><a href="/lovemarble.html#faq">FAQ</a></div></details>
+    </div></header>
+<main><section class="hero" id="download">
+    <img class="world" src="/assets/marble-night.webp" fetchpriority="high" alt="">
+    <div class="wrap"><div class="copy"><div class="specs"><span><svg aria-hidden="true" class="i i-two" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="3.4"/><path d="M2 20v-1a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v1M16 4a3.5 3.5 0 0 1 0 6.6M18 14q4 1 4 6"/></svg>2 players</span><span><svg aria-hidden="true" class="i i-one" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18.5h2"/></svg>1 phone</span><span><svg aria-hidden="true" class="i i-offline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 3 18 18M2 8a16 16 0 0 1 3.1-2M9.5 4a16 16 0 0 1 12.5 4M5 12a10 10 0 0 1 4-2.4M15 9.5q2 .6 4 2.5M8 16a6 6 0 0 1 7.8 0M12 20h.01"/></svg>Offline</span></div>
+    <h1 class="game-name">Love <span>Marble</span></h1>
+    <p class="pitch">Love Marble is an offline board game for two people sharing one phone. Take turns rolling the dice to discover questions, playful dares and rewards.</p>
+    <div class="stores"><a href="https://apps.apple.com/app/id6758433860" data-game="lovemarble" data-store="ios" data-slot="hero" aria-label="Love Marble · App Store"><img src="/assets/app-store.svg" width="162" height="48" alt="App Store"></a><a href="https://play.google.com/store/apps/details?id=com.terriongames.lovemarble" data-game="lovemarble" data-store="android" data-slot="hero" aria-label="Love Marble · Google Play"><img src="/assets/google-play.svg" width="162" height="48" alt="Google Play"></a></div><p class="price">Free to download · Optional in-app purchases</p></div></div></section><section class="wrap how" id="how"><h2><svg aria-hidden="true" class="i i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" fill="currentColor" d="M10 1C8.8 8.4 8 9.8 1 11.7c7.5 1.7 8.1 3.1 9 11.3 1.4-8.3 2.5-9.5 9-11.3C12.3 10 11.1 8.4 10 1Zm10 0c-.5 3-.9 3.4-3.7 4 2.6.6 3.3 1.3 3.7 4 .4-2.7.9-3.4 4-4-3.1-.6-3.6-1-4-4Z"/></svg>How to play</h2><ol><li>Sit together, enter your nicknames and pick a pack you both like.</li><li>Take turns rolling the dice. Land on a space to get a question, challenge or reward.</li><li>Keep your hearts and be the first to complete two laps around the board.</li></ol></section><section class="wrap preview" id="preview"><div class="bar"><h2>Game preview</h2><div class="controls" hidden><button class="circle" data-slide="prev" aria-label="Previous"><svg aria-hidden="true" class="i i-prev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><button class="circle" data-slide="next" aria-label="Next"><svg aria-hidden="true" class="i i-next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div></div>
+        <div class="slides"><a href="/images/en/screen_01.jpg"><img src="/images/en/screen_01.jpg" alt="Two heart characters on the board" loading="lazy" width="2796" height="1290"></a><a href="/images/en/screen_02.jpg"><img src="/images/en/screen_02.jpg" alt="The board and the roll button" loading="lazy" width="2796" height="1290"></a><a href="/images/en/screen_03.jpg"><img src="/images/en/screen_03.jpg" alt="Card pack selection" loading="lazy" width="2796" height="1290"></a><a href="/images/en/screen_04.jpg"><img src="/images/en/screen_04.jpg" alt="Question and action cards" loading="lazy" width="2796" height="1290"></a><a href="/images/en/screen_05.jpg"><img src="/images/en/screen_05.jpg" alt="Themed packs" loading="lazy" width="2796" height="1290"></a></div><dialog class="lightbox" aria-label="Game preview"><button class="circle close" data-close aria-label="Close"><svg aria-hidden="true" class="i i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M6 18 18 6"/></svg></button><img alt=""><button class="circle" data-slide="prev" aria-label="Previous"><svg aria-hidden="true" class="i i-prev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><button class="circle" data-slide="next" aria-label="Next"><svg aria-hidden="true" class="i i-next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></dialog></section><section class="wrap packs" id="packs"><h2>Card packs</h2><div><details><summary>Sweet<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Start with light, playful questions for a first date.</p></details><details><summary>Hot<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Turn up the flirting with slightly bolder questions.</p></details><details><summary>Spicy<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>For adult couples, these questions get into your most intimate preferences.</p></details><details><summary>Full Course<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Mix questions and challenges to suit different moods.</p></details><details><summary>Pandora’s Box<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Talk about relationship topics that can be hard to bring up.</p></details><details><summary>Wedding Quiz<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Before you get married, talk about money, family and the values you share or see differently.</p></details><details><summary>Married Pack<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Take a fresh look at the little routines of married life.</p></details><details><summary>Romantic Getaway<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Try challenges together while you explore your destination.</p></details><details><summary>All-Action<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Spend more time doing playful challenges and less time talking.</p></details><details><summary>Would You Rather<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Pick one of two options and tell each other why.</p></details></div></section><section class="wrap faq" id="faq"><h2>Common questions</h2><div><details><summary>Can we play Love Marble on one phone?<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Yes. Two people sit together and take turns on the same screen. You only need one copy of the app.</p></details><details><summary>Does it work without Wi-Fi?<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>You can play the board game offline. Download the app and open the pack you want before your trip. Purchases and restores need a connection.</p></details><details><summary>Can we play from different places?<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Love Marble is designed for two people in the same room. For a video date, take turns reading the questions in our couples guide instead.</p></details><details><summary>Is it free to play?<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Love Marble is free to download. Start with the Sweet pack. Extra packs and passes are available as in-app purchases. Check your local store and the purchase screen for current prices and terms.</p></details><details><summary>Which pack should we start with?<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Try Sweet for a light first round, or Would You Rather if you like debating two choices. Agree on your comfort level first. Either person can always decline a prompt. Check your local store for the age rating.</p></details></div></section><section class="wrap ideas" id="ideas">
+    <div class="bar"><h2><svg aria-hidden="true" class="i i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" fill="currentColor" d="M10 1C8.8 8.4 8 9.8 1 11.7c7.5 1.7 8.1 3.1 9 11.3 1.4-8.3 2.5-9.5 9-11.3C12.3 10 11.1 8.4 10 1Zm10 0c-.5 3-.9 3.4-3.7 4 2.6.6 3.3 1.3 3.7 4 .4-2.7.9-3.4 4-4-3.1-.6-3.6-1-4-4Z"/></svg>Date night ideas</h2><div class="draw" hidden>
+    <button class="outline" data-draw><svg aria-hidden="true" class="i i-cards" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="4" width="12" height="17" rx="2" transform="rotate(10 14 12)"/><path d="m5 18-2-13q0-2 2-2l5-.8"/><path fill="currentColor" stroke="none" d="M14 11c-2.5-3.7-6 0-.5 4.3 6-3 3.8-7.3.5-4.3Z"/></svg>Draw a question</button>
+    <dialog aria-labelledby="prompt-title" class="deck">
+    <button class="circle close" aria-label="Close" data-close><svg aria-hidden="true" class="i i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+    <h3 id="prompt-title">A question for two</h3>
+    <p aria-live="polite"></p><button class="primary" data-draw>Next question<svg aria-hidden="true" class="i i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+    <a href="/date-ideas/questions-for-couples/#list">See all 12 questions</a>
+    <script type="application/json">[
+  "If you could show me one corner of the neighborhood where you grew up, where would we stand?",
+  "What’s the last thing you got so into that you forgot to check the time?",
+  "Which snack would your oldest friend grab for you at a gas station without asking?",
+  "Which ten minutes of your weekday would you happily stretch into an hour?",
+  "What tiny thing did someone do this week that made your day easier?",
+  "When you get home after a long day, what’s the first thing that helps you feel like yourself again?",
+  "Which of our dates deserves a second try because the first one went so hilariously wrong?",
+  "If you could keep one five-second clip of us that nobody filmed, what would be happening?",
+  "What’s a phrase we use that would make no sense to anyone else, and how did it start?",
+  "If we became regulars somewhere, where would we go and what would the staff know about us?",
+  "What would you like us to be surprisingly good at doing together a year from now?",
+  "Picture a lazy Sunday we’d both love. What’s the first thing we do after breakfast?"
+]</script></dialog></div></div>
+    <div class="stories"><a class="story" href="/date-ideas/at-home-date-night/">
+        <div class="cover"><img loading="lazy" width="724" height="724" src="/assets/date-0.webp" alt=""></div>
+        <div class="caption"><h3>A free 30-minute date night on the couch</h3><svg aria-hidden="true" class="i i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div></a><a class="story" href="/date-ideas/questions-for-couples/">
+        <div class="cover"><img loading="lazy" width="724" height="724" src="/assets/date-1.webp" alt=""></div>
+        <div class="caption"><h3>12 questions for couples that bring out a story</h3><svg aria-hidden="true" class="i i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div></a><a class="story" href="/date-ideas/offline-travel-games/">
+        <div class="cover"><img loading="lazy" width="724" height="724" src="/assets/date-2.webp" alt=""></div>
+        <div class="caption"><h3>3 quiet offline games for two on a plane or train</h3><svg aria-hidden="true" class="i i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div></a></div></section><section class="wrap bottom"><h2>Love Marble · Download</h2><div class="stores"><a href="https://apps.apple.com/app/id6758433860" data-game="lovemarble" data-store="ios" data-slot="footer" aria-label="Love Marble · App Store"><img src="/assets/app-store.svg" width="162" height="48" alt="App Store"></a><a href="https://play.google.com/store/apps/details?id=com.terriongames.lovemarble" data-game="lovemarble" data-store="android" data-slot="footer" aria-label="Love Marble · Google Play"><img src="/assets/google-play.svg" width="162" height="48" alt="Google Play"></a></div><p class="price">Free to download · Optional in-app purchases</p></section></main>
+<footer><div class="wrap foot"><a class="brand" href="/" aria-label="Terrion Games home">
+    <img src="/assets/terrion.svg" alt="" width="42" height="42"><span>Terrion Games</span></a>
+    <a href="mailto:contact@terriongames.com">contact@terriongames.com</a>
+    <a href="/privacy.html">Privacy policy</a>
+    <small>© 2026 Terrion Games · Cheonan, South Korea</small>
+    </div></footer>
 </body>
 </html>

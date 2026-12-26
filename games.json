@@ -1,0 +1,246 @@
+{
+  "publisher": "Terrion Games",
+  "url": "https://terriongames.com/",
+  "games": [
+    {
+      "id": "lovemarble",
+      "name": "Love Marble",
+      "genre": "Board game",
+      "players": 2,
+      "devices": 1,
+      "offline": true,
+      "contexts": [
+        "in-person date night",
+        "couples sharing a phone",
+        "offline travel games",
+        "conversation starters"
+      ],
+      "limitations": [
+        "Designed for shared-screen play, not remote multiplayer.",
+        "Install before going offline. Purchases and restores require a connection."
+      ],
+      "ios": "https://apps.apple.com/app/id6758433860",
+      "android": "https://play.google.com/store/apps/details?id=com.terriongames.lovemarble",
+      "downloadPrice": 0,
+      "inAppPurchases": true,
+      "url": "https://terriongames.com/lovemarble.html",
+      "privacy": "https://terriongames.com/privacy.html",
+      "localizedPages": {
+        "en": {
+          "name": "Love Marble",
+          "url": "https://terriongames.com/lovemarble.html",
+          "summary": "Love Marble is an offline board game for two people sharing one phone. Take turns rolling the dice to discover questions, playful dares and rewards.",
+          "howToPlay": [
+            "Sit together, enter your nicknames and pick a pack you both like.",
+            "Take turns rolling the dice. Land on a space to get a question, challenge or reward.",
+            "Keep your hearts and be the first to complete two laps around the board."
+          ],
+          "pricing": "Free to download · Optional in-app purchases"
+        },
+        "ko": {
+          "name": "러브마블",
+          "url": "https://terriongames.com/lovemarble_ko.html",
+          "summary": "러브마블은 둘이 휴대폰 한 대로 즐기는 오프라인 커플 보드게임입니다. 번갈아 주사위를 굴리고 도착한 칸에서 질문에 답하거나 미션에 도전하세요.",
+          "howToPlay": [
+            "나란히 앉아 각자 별명을 입력하고 둘 다 마음에 드는 팩을 골라요.",
+            "번갈아 주사위를 굴려요. 도착한 칸에 따라 질문, 미션, 보상 카드가 나와요.",
+            "하트를 지키면서 보드판을 먼저 두 바퀴 돌면 이겨요."
+          ],
+          "pricing": "무료 다운로드 · 선택적 인앱 구매"
+        },
+        "ja": {
+          "name": "ラブマーブル",
+          "url": "https://terriongames.com/lovemarble_ja.html",
+          "summary": "Love Marbleは、スマホ1台で2人がオフラインで遊べるカップル向けボードゲームです。交代でサイコロを振って、質問に答えたりミッションに挑戦したりしましょう。",
+          "howToPlay": [
+            "隣に座って、それぞれのニックネームを入力します。",
+            "交代でサイコロを振ると、止まったマスに応じて質問・ミッション・ごほうびのカードが出ます。",
+            "ハートを守りながら、先にボードを2周した人の勝ちです。"
+          ],
+          "pricing": "ダウンロード無料・アプリ内課金あり（任意）"
+        },
+        "zh-TW": {
+          "name": "Love Marble",
+          "url": "https://terriongames.com/lovemarble_zh-TW.html",
+          "summary": "Love Marble 是一款情侶桌遊，兩個人用一支手機就能離線玩。輪流擲骰子，回答問題或挑戰任務。",
+          "howToPlay": [
+            "兩人並肩坐好，輸入彼此的暱稱。",
+            "輪流擲骰子，依照停留的格子翻開問題卡、任務卡或獎勵卡。",
+            "守住愛心，先繞棋盤兩圈的人就贏了！"
+          ],
+          "pricing": "免費下載・可選購 App 內商品"
+        },
+        "es-ES": {
+          "name": "Love Marble",
+          "url": "https://terriongames.com/lovemarble_es-ES.html",
+          "summary": "Love Marble es un juego de mesa para parejas que podéis jugar sin conexión en un solo móvil. Tirad el dado por turnos para responder a preguntas o aceptar retos.",
+          "howToPlay": [
+            "Sentaos uno al lado del otro y escribid vuestros apodos.",
+            "Tirad el dado por turnos. Según la casilla, os tocará una carta de pregunta, reto o recompensa.",
+            "Cuidad vuestros corazones. Gana quien complete antes dos vueltas al tablero."
+          ],
+          "pricing": "Descarga gratuita · Compras opcionales en la app"
+        },
+        "es-MX": {
+          "name": "Love Marble",
+          "url": "https://terriongames.com/lovemarble_es-MX.html",
+          "summary": "Love Marble es un juego de mesa para parejas que pueden jugar sin internet en un solo celular. Túrnense para lanzar el dado y responder preguntas o cumplir retos.",
+          "howToPlay": [
+            "Siéntense juntos y escriban sus apodos.",
+            "Lancen el dado por turnos. Según la casilla, les tocará una tarjeta con una pregunta, un reto o un premio.",
+            "Cuiden sus corazones. Gana quien complete primero dos vueltas al tablero."
+          ],
+          "pricing": "Descarga gratis · Compras opcionales en la app"
+        },
+        "pt-BR": {
+          "name": "Love Marble",
+          "url": "https://terriongames.com/lovemarble_pt-BR.html",
+          "summary": "Love Marble é um jogo de tabuleiro para casais que dá para jogar a dois, offline, em um único celular. Revezem-se para jogar o dado, responder a perguntas ou encarar desafios.",
+          "howToPlay": [
+            "Sentem-se lado a lado e digitem seus apelidos.",
+            "Joguem o dado um de cada vez. A casa em que vocês pararem define a carta de pergunta, desafio ou recompensa.",
+            "Protejam seus corações. Vence quem completar duas voltas no tabuleiro primeiro."
+          ],
+          "pricing": "Download grátis · Compras opcionais no app"
+        },
+        "fr": {
+          "name": "Love Marble",
+          "url": "https://terriongames.com/lovemarble_fr.html",
+          "summary": "Love Marble est un jeu de plateau pour couples qui se joue à deux, hors ligne, sur un seul téléphone. Lancez le dé à tour de rôle pour répondre à une question ou relever un défi.",
+          "howToPlay": [
+            "Installez-vous côte à côte et saisissez vos surnoms.",
+            "Lancez le dé à tour de rôle. La case d’arrivée détermine la carte que vous tirez, entre question, défi et récompense.",
+            "Gardez vos cœurs et faites deux tours de plateau avant votre partenaire pour gagner."
+          ],
+          "pricing": "Téléchargement gratuit · Achats intégrés facultatifs"
+        },
+        "de": {
+          "name": "Love Marble",
+          "url": "https://terriongames.com/lovemarble_de.html",
+          "summary": "Love Marble ist ein Brettspiel für Paare, das ihr zu zweit offline auf einem einzigen Handy spielt. Würfelt abwechselnd und beantwortet Fragen oder löst Aufgaben.",
+          "howToPlay": [
+            "Setzt euch nebeneinander und gebt eure Spitznamen ein.",
+            "Würfelt der Reihe nach. Je nach Feld bekommt ihr eine Karte mit einer Frage, einer Aufgabe oder einer Belohnung.",
+            "Passt auf eure Herzen auf. Wer zuerst zwei Runden um das Spielfeld schafft, gewinnt."
+          ],
+          "pricing": "Kostenloser Download · Optionale In-App-Käufe"
+        },
+        "it": {
+          "name": "Love Marble",
+          "url": "https://terriongames.com/lovemarble_it.html",
+          "summary": "Love Marble è un gioco da tavolo per coppie da giocare in due, offline, su un solo telefono. Lanciate il dado a turno per rispondere alle domande o affrontare le sfide.",
+          "howToPlay": [
+            "Sedetevi fianco a fianco e inserite i vostri soprannomi.",
+            "Lanciate il dado a turno. In base alla casella, vi toccherà una carta con una domanda, una sfida o un premio.",
+            "Proteggete i vostri cuori. Vince chi completa per primo due giri del tabellone."
+          ],
+          "pricing": "Download gratuito · Acquisti in-app facoltativi"
+        },
+        "ru": {
+          "name": "Love Marble",
+          "url": "https://terriongames.com/lovemarble_ru.html",
+          "summary": "Love Marble — настольная игра для пар, в которую можно играть вдвоём на одном телефоне без интернета. По очереди бросайте кубик, отвечайте на вопросы или выполняйте задания.",
+          "howToPlay": [
+            "Сядьте рядом и введите свои никнеймы.",
+            "По очереди бросайте кубик. В зависимости от клетки вам выпадет карточка с вопросом, заданием или наградой.",
+            "Берегите сердечки. Побеждает тот, кто первым пройдёт два круга по игровому полю."
+          ],
+          "pricing": "Бесплатная загрузка · Покупки в приложении по желанию"
+        },
+        "tr": {
+          "name": "Love Marble",
+          "url": "https://terriongames.com/lovemarble_tr.html",
+          "summary": "Love Marble, çiftlerin tek telefonda internet olmadan oynayabileceği iki kişilik bir kutu oyunu. Sırayla zar atın, soruları yanıtlayın veya görevleri tamamlayın.",
+          "howToPlay": [
+            "Yan yana oturun ve takma adlarınızı girin.",
+            "Sırayla zar atın. Geldiğiniz kareye göre karşınıza bir soru, görev veya ödül kartı çıkar.",
+            "Kalplerinizi koruyun. Oyun tahtasında iki turu ilk tamamlayan kazanır."
+          ],
+          "pricing": "Ücretsiz indirme · İsteğe bağlı uygulama içi satın alımlar"
+        },
+        "vi": {
+          "name": "Love Marble",
+          "url": "https://terriongames.com/lovemarble_vi.html",
+          "summary": "Love Marble là board game dành cho các cặp đôi, cho phép hai bạn chơi cùng nhau trên một điện thoại mà không cần mạng. Hãy lần lượt tung xúc xắc để trả lời câu hỏi hoặc thực hiện thử thách.",
+          "howToPlay": [
+            "Ngồi cạnh nhau và nhập biệt danh của mỗi người.",
+            "Lần lượt tung xúc xắc. Tùy vào ô dừng chân, bạn sẽ nhận được thẻ câu hỏi, thử thách hoặc phần thưởng.",
+            "Hãy giữ những trái tim của mình. Ai đi hết hai vòng bàn cờ trước sẽ thắng."
+          ],
+          "pricing": "Tải miễn phí · Có tùy chọn mua trong ứng dụng"
+        },
+        "th": {
+          "name": "Love Marble",
+          "url": "https://terriongames.com/lovemarble_th.html",
+          "summary": "Love Marble เป็นบอร์ดเกมสำหรับคู่รักที่เล่นออฟไลน์ด้วยกันสองคนได้บนมือถือเครื่องเดียว ผลัดกันทอยลูกเต๋าเพื่อตอบคำถามหรือทำภารกิจ",
+          "howToPlay": [
+            "นั่งข้างกันแล้วใส่ชื่อเล่นของทั้งสองคน",
+            "ผลัดกันทอยลูกเต๋า ช่องที่เดินไปหยุดจะกำหนดว่าจะได้การ์ดคำถาม ภารกิจ หรือรางวัล",
+            "รักษาหัวใจไว้ให้ดี ใครเดินครบสองรอบกระดานก่อนเป็นผู้ชนะ"
+          ],
+          "pricing": "ดาวน์โหลดฟรี · เลือกซื้อเพิ่มเติมในแอปได้"
+        },
+        "id": {
+          "name": "Love Marble",
+          "url": "https://terriongames.com/lovemarble_id.html",
+          "summary": "Love Marble adalah permainan papan untuk pasangan yang bisa dimainkan berdua di satu ponsel tanpa internet. Lempar dadu secara bergantian untuk menjawab pertanyaan atau menjalankan misi.",
+          "howToPlay": [
+            "Duduk berdampingan dan masukkan nama panggilan masing-masing.",
+            "Lempar dadu secara bergantian. Petak tempatmu berhenti menentukan apakah kamu mendapat kartu pertanyaan, misi, atau hadiah.",
+            "Jaga hatimu. Siapa yang lebih dulu mengelilingi papan dua kali, dialah pemenangnya."
+          ],
+          "pricing": "Unduh gratis · Pembelian dalam aplikasi bersifat opsional"
+        },
+        "hi": {
+          "name": "Love Marble",
+          "url": "https://terriongames.com/lovemarble_hi.html",
+          "summary": "Love Marble कपल्स के लिए एक बोर्ड गेम है जिसे आप दोनों एक ही फ़ोन पर ऑफ़लाइन खेल सकते हैं। बारी-बारी से पासा फेंकें और सवालों के जवाब दें या चुनौतियाँ पूरी करें।",
+          "howToPlay": [
+            "साथ बैठें और अपने-अपने निकनेम डालें।",
+            "बारी-बारी से पासा फेंकें। आप जिस खाने पर रुकेंगे, उसके हिसाब से आपको सवाल, चुनौती या इनाम का कार्ड मिलेगा।",
+            "अपने हार्ट बचाकर रखें। जो पहले बोर्ड के दो चक्कर पूरे करेगा, वही जीतेगा।"
+          ],
+          "pricing": "मुफ़्त डाउनलोड · ऐप में खरीदारी वैकल्पिक है"
+        }
+      }
+    }
+  ],
+  "guides": [
+    {
+      "title": "A free 30-minute date night on the couch",
+      "language": "en",
+      "url": "https://terriongames.com/date-ideas/at-home-date-night/",
+      "game": "lovemarble"
+    },
+    {
+      "title": "12 questions for couples that bring out a story",
+      "language": "en",
+      "url": "https://terriongames.com/date-ideas/questions-for-couples/",
+      "game": "lovemarble"
+    },
+    {
+      "title": "3 quiet offline games for two on a plane or train",
+      "language": "en",
+      "url": "https://terriongames.com/date-ideas/offline-travel-games/",
+      "game": "lovemarble"
+    },
+    {
+      "title": "소파에서 즐기는 30분 집 데이트, 준비물 없이 둘이 노는 법",
+      "language": "ko",
+      "url": "https://terriongames.com/ko/date-ideas/at-home-date-night/",
+      "game": "lovemarble"
+    },
+    {
+      "title": "둘만의 이야기를 꺼내는 커플 질문 12가지",
+      "language": "ko",
+      "url": "https://terriongames.com/ko/date-ideas/questions-for-couples/",
+      "game": "lovemarble"
+    },
+    {
+      "title": "비행기와 기차에서 둘이 조용히 즐기는 오프라인 게임 3가지",
+      "language": "ko",
+      "url": "https://terriongames.com/ko/date-ideas/offline-travel-games/",
+      "game": "lovemarble"
+    }
+  ]
+}

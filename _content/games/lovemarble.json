@@ -1,0 +1,507 @@
+{
+  "id": "lovemarble",
+  "name": "Love Marble",
+  "localNames": {
+    "ko": "러브마블",
+    "ja": "ラブマーブル"
+  },
+  "slug": "lovemarble",
+  "order": 1,
+  "icon": "/images/icon.png",
+  "art": "/assets/marble-night.webp",
+  "privacy": "/privacy.html",
+  "screenshots": "/images/{locale}/screen_{n:02}.jpg",
+  "screenCount": 5,
+  "ios": "https://apps.apple.com/app/id6758433860",
+  "android": "https://play.google.com/store/apps/details?id=com.terriongames.lovemarble",
+  "players": 2,
+  "devices": 1,
+  "offline": true,
+  "genre": "Board game",
+  "downloadPrice": 0,
+  "inAppPurchases": true,
+  "contexts": [
+    "in-person date night",
+    "couples sharing a phone",
+    "offline travel games",
+    "conversation starters"
+  ],
+  "limitations": [
+    "Designed for shared-screen play, not remote multiplayer.",
+    "Install before going offline. Purchases and restores require a connection."
+  ],
+  "packs": [
+    "Sweet",
+    "Hot",
+    "Spicy",
+    "Full Course",
+    "Pandora’s Box",
+    "Wedding Quiz",
+    "Married Pack",
+    "Romantic Getaway",
+    "All-Action",
+    "Would You Rather"
+  ],
+  "localPacks": {
+    "ko": [
+      "스위트",
+      "핫",
+      "스파이시",
+      "풀 코스",
+      "판도라의 상자",
+      "웨딩 퀴즈",
+      "매리드 팩",
+      "로맨틱 여행",
+      "올 액션",
+      "밸런스 게임"
+    ]
+  },
+  "locales": {
+    "en": {
+      "title": "Love Marble | Offline couples board game for one phone",
+      "intro": "Love Marble is an offline board game for two people sharing one phone. Take turns rolling the dice to discover questions, playful dares and rewards.",
+      "steps": [
+        "Sit together, enter your nicknames and pick a pack you both like.",
+        "Take turns rolling the dice. Land on a space to get a question, challenge or reward.",
+        "Keep your hearts and be the first to complete two laps around the board."
+      ],
+      "price": "Free to download · Optional in-app purchases",
+      "offline": "Offline",
+      "two": "2 players",
+      "one": "1 phone",
+      "pitch": "A board game for couples. Roll the dice, trade stories and try a dare, all on one phone.",
+      "faq": [
+        [
+          "Can we play Love Marble on one phone?",
+          "Yes. Two people sit together and take turns on the same screen. You only need one copy of the app."
+        ],
+        [
+          "Does it work without Wi-Fi?",
+          "You can play the board game offline. Download the app and open the pack you want before your trip. Purchases and restores need a connection."
+        ],
+        [
+          "Can we play from different places?",
+          "Love Marble is designed for two people in the same room. For a video date, take turns reading the questions in our couples guide instead."
+        ],
+        [
+          "Is it free to play?",
+          "Love Marble is free to download. Start with the Sweet pack. Extra packs and passes are available as in-app purchases. Check your local store and the purchase screen for current prices and terms."
+        ],
+        [
+          "Which pack should we start with?",
+          "Try Sweet for a light first round, or Would You Rather if you like debating two choices. Agree on your comfort level first. Either person can always decline a prompt. Check your local store for the age rating."
+        ]
+      ],
+      "packDescriptions": [
+        "Start with light, playful questions for a first date.",
+        "Turn up the flirting with slightly bolder questions.",
+        "For adult couples, these questions get into your most intimate preferences.",
+        "Mix questions and challenges to suit different moods.",
+        "Talk about relationship topics that can be hard to bring up.",
+        "Before you get married, talk about money, family and the values you share or see differently.",
+        "Take a fresh look at the little routines of married life.",
+        "Try challenges together while you explore your destination.",
+        "Spend more time doing playful challenges and less time talking.",
+        "Pick one of two options and tell each other why."
+      ]
+    },
+    "ko": {
+      "title": "러브마블 | 휴대폰 한 대로 즐기는 오프라인 커플 보드게임",
+      "intro": "러브마블은 둘이 휴대폰 한 대로 즐기는 오프라인 커플 보드게임입니다. 번갈아 주사위를 굴리고 도착한 칸에서 질문에 답하거나 미션에 도전하세요.",
+      "steps": [
+        "나란히 앉아 각자 별명을 입력하고 둘 다 마음에 드는 팩을 골라요.",
+        "번갈아 주사위를 굴려요. 도착한 칸에 따라 질문, 미션, 보상 카드가 나와요.",
+        "하트를 지키면서 보드판을 먼저 두 바퀴 돌면 이겨요."
+      ],
+      "price": "무료 다운로드 · 선택적 인앱 구매",
+      "offline": "오프라인",
+      "two": "2인",
+      "one": "휴대폰 1대",
+      "pitch": "둘이서 즐기는 커플 보드게임. 주사위를 굴려 서로의 이야기를 듣고, 장난스러운 미션에 도전해 보세요.",
+      "faq": [
+        [
+          "휴대폰 한 대로 둘이 할 수 있나요?",
+          "네. 한 사람만 러브마블을 설치하면 같은 화면을 보면서 번갈아 플레이할 수 있어요."
+        ],
+        [
+          "인터넷이 안 되는 곳에서도 되나요?",
+          "기본 보드게임은 오프라인에서 즐길 수 있어요. 여행 전 앱을 설치하고 원하는 팩을 미리 열어 보세요. 구매와 구매 복원에는 인터넷 연결이 필요해요."
+        ],
+        [
+          "장거리 커플도 각자 휴대폰으로 접속할 수 있나요?",
+          "러브마블은 같은 장소에서 함께하는 대면 게임이에요. 영상 통화 중이라면 커플 질문 가이드에서 한 가지씩 골라 서로에게 읽어 주세요."
+        ],
+        [
+          "무료로 플레이할 수 있나요?",
+          "러브마블은 무료로 설치하고 스위트 팩으로 시작할 수 있어요. 추가 팩과 패스는 앱에서 선택해 구매할 수 있어요. 최신 가격과 이용 조건은 해당 국가의 스토어와 결제 화면에서 확인해 주세요."
+        ],
+        [
+          "어떤 팩으로 시작하면 좋을까요?",
+          "처음엔 가벼운 스위트 팩을, 두 가지 선택지를 두고 이야기하고 싶다면 밸런스 게임 팩을 추천해요. 먼저 둘 다 편한 수위를 정하고 원치 않는 질문이나 행동은 언제든 거절하세요. 이용 연령은 각 지역 스토어에서 확인해 주세요."
+        ]
+      ],
+      "packDescriptions": [
+        "첫 데이트에 어울리는 가볍고 설레는 질문으로 대화를 시작해 보세요.",
+        "조금 더 대담한 질문으로 서로에게 호감을 표현해 보세요.",
+        "성인 커플이 둘만의 가장 사적인 취향을 이야기하는 질문들이에요.",
+        "여러 분위기의 질문과 미션을 번갈아 즐겨 보세요.",
+        "평소 쉽게 꺼내지 못한 연애 이야기를 나눠 보세요.",
+        "결혼 전 돈과 가족, 서로의 가치관에 대해 이야기해 보세요.",
+        "부부로 함께하는 익숙한 일상을 새로운 눈으로 바라보세요.",
+        "여행지에서 둘이 함께 미션에 도전해 보세요.",
+        "말보다 행동이 필요한 미션에 도전해 보세요.",
+        "두 가지 중 하나를 고르고 서로의 선택에 담긴 이유를 들어 보세요."
+      ]
+    },
+    "ja": {
+      "title": "Love Marble（ラブマーブル）｜カップル向けボードゲーム",
+      "intro": "Love Marbleは、スマホ1台で2人がオフラインで遊べるカップル向けボードゲームです。交代でサイコロを振って、質問に答えたりミッションに挑戦したりしましょう。",
+      "steps": [
+        "隣に座って、それぞれのニックネームを入力します。",
+        "交代でサイコロを振ると、止まったマスに応じて質問・ミッション・ごほうびのカードが出ます。",
+        "ハートを守りながら、先にボードを2周した人の勝ちです。"
+      ],
+      "price": "ダウンロード無料・アプリ内課金あり（任意）",
+      "offline": "オフライン",
+      "two": "2人用",
+      "one": "スマホ1台",
+      "packDescriptions": [
+        "初デートにぴったりの、ちょっとドキドキする気軽な質問から始めてみましょう。",
+        "少し大胆な質問で、相手への好意をさりげなく伝えてみましょう。",
+        "大人のカップルが、ふだんは人に話さないプライベートな好みを語り合える質問です。",
+        "さまざまな雰囲気の質問やお題を組み合わせて楽しめます。",
+        "普段はなかなか切り出せない、ふたりの関係について話してみましょう。",
+        "結婚前に、お金や家族、お互いの価値観について話し合ってみましょう。",
+        "夫婦の何気ない日常を、いつもと違う視点で見つめてみましょう。",
+        "旅先でふたり一緒にお題に挑戦してみましょう。",
+        "会話よりも実際にやってみることが中心のお題です。",
+        "ふたつの選択肢からひとつを選び、その理由をお互いに話してみましょう。"
+      ]
+    },
+    "zh-TW": {
+      "title": "Love Marble｜雙人情侶桌遊",
+      "intro": "Love Marble 是一款情侶桌遊，兩個人用一支手機就能離線玩。輪流擲骰子，回答問題或挑戰任務。",
+      "steps": [
+        "兩人並肩坐好，輸入彼此的暱稱。",
+        "輪流擲骰子，依照停留的格子翻開問題卡、任務卡或獎勵卡。",
+        "守住愛心，先繞棋盤兩圈的人就贏了！"
+      ],
+      "price": "免費下載・可選購 App 內商品",
+      "offline": "離線遊玩",
+      "two": "2 人",
+      "one": "1 支手機",
+      "packDescriptions": [
+        "從輕鬆又讓人有點心動的問題聊起，很適合第一次約會。",
+        "試著用大膽一點的問題，和對方調調情。",
+        "這些問題適合成年伴侶聊聊彼此最私密的喜好。",
+        "隨著氣氛變化，穿插不同風格的問題和任務。",
+        "聊聊平常不太容易開口的感情話題。",
+        "結婚前，一起聊聊金錢、家庭和彼此的價值觀。",
+        "換個角度，重新看看婚後兩人的日常。",
+        "在旅途中，一起挑戰專為兩人設計的任務。",
+        "試試以實際行動為主、不用多說話的挑戰。",
+        "從兩個選項中選出一個，再跟對方分享原因。"
+      ]
+    },
+    "es-ES": {
+      "title": "Love Marble · Juego de mesa para parejas",
+      "intro": "Love Marble es un juego de mesa para parejas que podéis jugar sin conexión en un solo móvil. Tirad el dado por turnos para responder a preguntas o aceptar retos.",
+      "steps": [
+        "Sentaos uno al lado del otro y escribid vuestros apodos.",
+        "Tirad el dado por turnos. Según la casilla, os tocará una carta de pregunta, reto o recompensa.",
+        "Cuidad vuestros corazones. Gana quien complete antes dos vueltas al tablero."
+      ],
+      "price": "Descarga gratuita · Compras opcionales en la app",
+      "offline": "Sin conexión",
+      "two": "2 jugadores",
+      "one": "1 móvil",
+      "packDescriptions": [
+        "Empezad con preguntas ligeras y un toque de coqueteo para una primera cita.",
+        "Atreveos a coquetear con preguntas un poco más directas.",
+        "Estas preguntas son para parejas adultas que quieran hablar de sus gustos más íntimos.",
+        "Combinad preguntas y retos de distintos estilos según os apetezca.",
+        "Hablad de esos temas de pareja que a veces cuesta sacar.",
+        "Antes de casaros, hablad de dinero, de familia y de lo que más le importa a cada uno.",
+        "Mirad con otros ojos los pequeños detalles de vuestro día a día como matrimonio.",
+        "Probad retos en pareja mientras exploráis vuestro destino.",
+        "Pasad de las palabras a la acción con retos prácticos y divertidos.",
+        "Elegid una de las dos opciones y explicad el porqué de vuestra elección."
+      ]
+    },
+    "es-MX": {
+      "title": "Love Marble · Juego de mesa para parejas",
+      "intro": "Love Marble es un juego de mesa para parejas que pueden jugar sin internet en un solo celular. Túrnense para lanzar el dado y responder preguntas o cumplir retos.",
+      "steps": [
+        "Siéntense juntos y escriban sus apodos.",
+        "Lancen el dado por turnos. Según la casilla, les tocará una tarjeta con una pregunta, un reto o un premio.",
+        "Cuiden sus corazones. Gana quien complete primero dos vueltas al tablero."
+      ],
+      "price": "Descarga gratis · Compras opcionales en la app",
+      "offline": "Sin internet",
+      "two": "2 jugadores",
+      "one": "1 celular",
+      "packDescriptions": [
+        "Empiecen con preguntas ligeras y un toque de coqueteo para una primera cita.",
+        "Coqueteen un poco más con preguntas algo más atrevidas.",
+        "Estas preguntas son para parejas adultas que quieran hablar de sus gustos más íntimos.",
+        "Combinen preguntas y retos de distintos estilos según el ánimo del momento.",
+        "Platiquen sobre esos temas de pareja que a veces cuesta tocar.",
+        "Antes de casarse, hablen de dinero, familia y los valores de cada quien.",
+        "Vean con otros ojos esos pequeños detalles de su vida diaria como matrimonio.",
+        "Prueben retos en pareja mientras recorren el lugar que visitan.",
+        "Pasen de las palabras a la acción con retos para ponerse en movimiento.",
+        "Elijan una de dos opciones y cuéntense por qué la eligieron."
+      ]
+    },
+    "pt-BR": {
+      "title": "Love Marble · Jogo de tabuleiro para casais",
+      "intro": "Love Marble é um jogo de tabuleiro para casais que dá para jogar a dois, offline, em um único celular. Revezem-se para jogar o dado, responder a perguntas ou encarar desafios.",
+      "steps": [
+        "Sentem-se lado a lado e digitem seus apelidos.",
+        "Joguem o dado um de cada vez. A casa em que vocês pararem define a carta de pergunta, desafio ou recompensa.",
+        "Protejam seus corações. Vence quem completar duas voltas no tabuleiro primeiro."
+      ],
+      "price": "Download grátis · Compras opcionais no app",
+      "offline": "Offline",
+      "two": "2 jogadores",
+      "one": "1 celular",
+      "packDescriptions": [
+        "Comecem com perguntas leves e um toque de paquera para o primeiro encontro.",
+        "Entrem no clima de flerte com perguntas um pouco mais ousadas.",
+        "Estas perguntas são para casais adultos que querem conversar sobre suas preferências mais íntimas.",
+        "Misturem perguntas e desafios de vários estilos conforme o clima do momento.",
+        "Conversem sobre assuntos da relação que nem sempre são fáceis de abordar.",
+        "Antes de se casar, falem sobre dinheiro, família e os valores de cada um.",
+        "Olhem com outros olhos para os pequenos detalhes da rotina de casados.",
+        "Façam desafios a dois enquanto exploram o destino da viagem.",
+        "Deixem a conversa um pouco de lado e partam para a ação com desafios em dupla.",
+        "Escolham uma das duas opções e contem o motivo da escolha."
+      ]
+    },
+    "fr": {
+      "title": "Love Marble · Jeu de plateau pour couples",
+      "intro": "Love Marble est un jeu de plateau pour couples qui se joue à deux, hors ligne, sur un seul téléphone. Lancez le dé à tour de rôle pour répondre à une question ou relever un défi.",
+      "steps": [
+        "Installez-vous côte à côte et saisissez vos surnoms.",
+        "Lancez le dé à tour de rôle. La case d’arrivée détermine la carte que vous tirez, entre question, défi et récompense.",
+        "Gardez vos cœurs et faites deux tours de plateau avant votre partenaire pour gagner."
+      ],
+      "price": "Téléchargement gratuit · Achats intégrés facultatifs",
+      "offline": "Hors ligne",
+      "two": "2 joueurs",
+      "one": "1 téléphone",
+      "packDescriptions": [
+        "Commencez par des questions légères, avec une pointe de séduction, pour un premier rendez-vous.",
+        "Flirtez avec des questions un peu plus audacieuses.",
+        "Ces questions invitent les couples adultes à parler de leurs préférences les plus intimes.",
+        "Alternez entre questions et défis au gré de vos envies.",
+        "Abordez les sujets de couple dont il est parfois difficile de parler.",
+        "Avant de vous marier, parlez d’argent, de famille et de vos valeurs respectives.",
+        "Portez un regard neuf sur les petits rituels de votre vie de couple après le mariage.",
+        "Relevez des défis à deux au fil de vos découvertes en voyage.",
+        "Passez à l’action avec des défis qui demandent plus de gestes que de paroles.",
+        "Choisissez entre deux possibilités et expliquez à l’autre les raisons de votre choix."
+      ]
+    },
+    "de": {
+      "title": "Love Marble · Brettspiel für Paare",
+      "intro": "Love Marble ist ein Brettspiel für Paare, das ihr zu zweit offline auf einem einzigen Handy spielt. Würfelt abwechselnd und beantwortet Fragen oder löst Aufgaben.",
+      "steps": [
+        "Setzt euch nebeneinander und gebt eure Spitznamen ein.",
+        "Würfelt der Reihe nach. Je nach Feld bekommt ihr eine Karte mit einer Frage, einer Aufgabe oder einer Belohnung.",
+        "Passt auf eure Herzen auf. Wer zuerst zwei Runden um das Spielfeld schafft, gewinnt."
+      ],
+      "price": "Kostenloser Download · Optionale In-App-Käufe",
+      "offline": "Offline",
+      "two": "2 Personen",
+      "one": "1 Handy",
+      "packDescriptions": [
+        "Startet mit lockeren Fragen und ein bisschen Herzklopfen ins erste Date.",
+        "Flirtet mit etwas gewagteren Fragen miteinander.",
+        "Mit diesen Fragen können erwachsene Paare über ihre intimsten Vorlieben sprechen.",
+        "Kombiniert Fragen und Aufgaben für unterschiedliche Stimmungen.",
+        "Sprecht über Beziehungsthemen, die sich im Alltag nur schwer ansprechen lassen.",
+        "Sprecht vor der Hochzeit über Geld, Familie und eure persönlichen Werte.",
+        "Entdeckt die kleinen Gewohnheiten eures Ehealltags neu.",
+        "Stellt euch auf Reisen gemeinsamen Aufgaben, während ihr euren Urlaubsort erkundet.",
+        "Bei diesen Aufgaben geht es vor allem ums Mitmachen und weniger ums Reden.",
+        "Wählt jeweils eine von zwei Möglichkeiten und erklärt euch gegenseitig, warum ihr euch so entschieden habt."
+      ]
+    },
+    "it": {
+      "title": "Love Marble · Gioco da tavolo per coppie",
+      "intro": "Love Marble è un gioco da tavolo per coppie da giocare in due, offline, su un solo telefono. Lanciate il dado a turno per rispondere alle domande o affrontare le sfide.",
+      "steps": [
+        "Sedetevi fianco a fianco e inserite i vostri soprannomi.",
+        "Lanciate il dado a turno. In base alla casella, vi toccherà una carta con una domanda, una sfida o un premio.",
+        "Proteggete i vostri cuori. Vince chi completa per primo due giri del tabellone."
+      ],
+      "price": "Download gratuito · Acquisti in-app facoltativi",
+      "offline": "Offline",
+      "two": "2 giocatori",
+      "one": "1 telefono",
+      "packDescriptions": [
+        "Iniziate con domande leggere e un pizzico di flirt, ideali per un primo appuntamento.",
+        "Flirtate con domande un po’ più audaci.",
+        "Queste domande invitano le coppie adulte a parlare delle loro preferenze più intime.",
+        "Alternate domande e sfide di vario tipo a seconda dell’atmosfera.",
+        "Parlate di quegli aspetti della vita di coppia che a volte è difficile affrontare.",
+        "Prima di sposarvi, confrontatevi su soldi, famiglia e valori personali.",
+        "Riscoprite i piccoli gesti della vostra quotidianità da sposati.",
+        "Mettetevi alla prova in due mentre esplorate la meta del vostro viaggio.",
+        "Passate dalle parole ai fatti con sfide che puntano soprattutto sull’azione.",
+        "Scegliete una delle due opzioni e raccontatevi il perché."
+      ]
+    },
+    "ru": {
+      "title": "Love Marble · Настольная игра для пар",
+      "intro": "Love Marble — настольная игра для пар, в которую можно играть вдвоём на одном телефоне без интернета. По очереди бросайте кубик, отвечайте на вопросы или выполняйте задания.",
+      "steps": [
+        "Сядьте рядом и введите свои никнеймы.",
+        "По очереди бросайте кубик. В зависимости от клетки вам выпадет карточка с вопросом, заданием или наградой.",
+        "Берегите сердечки. Побеждает тот, кто первым пройдёт два круга по игровому полю."
+      ],
+      "price": "Бесплатная загрузка · Покупки в приложении по желанию",
+      "offline": "Без интернета",
+      "two": "2 игрока",
+      "one": "1 телефон",
+      "packDescriptions": [
+        "Начните с лёгких вопросов с намёком на флирт, которые подойдут для первого свидания.",
+        "Пофлиртуйте друг с другом с помощью чуть более смелых вопросов.",
+        "Эти вопросы для взрослых пар, которые хотят обсудить свои самые сокровенные предпочтения.",
+        "Чередуйте вопросы и задания под разное настроение.",
+        "Обсудите то, о чём порой непросто заговорить в отношениях.",
+        "До свадьбы поговорите о деньгах, семье и о том, что важно для каждого из вас.",
+        "Взгляните по-новому на привычные мелочи супружеской жизни.",
+        "Выполняйте задания вдвоём, пока знакомитесь с новым местом в путешествии.",
+        "В этих заданиях меньше разговоров и больше действий.",
+        "Выберите один из двух вариантов и объясните друг другу свой выбор."
+      ]
+    },
+    "tr": {
+      "title": "Love Marble · Çiftler için kutu oyunu",
+      "intro": "Love Marble, çiftlerin tek telefonda internet olmadan oynayabileceği iki kişilik bir kutu oyunu. Sırayla zar atın, soruları yanıtlayın veya görevleri tamamlayın.",
+      "steps": [
+        "Yan yana oturun ve takma adlarınızı girin.",
+        "Sırayla zar atın. Geldiğiniz kareye göre karşınıza bir soru, görev veya ödül kartı çıkar.",
+        "Kalplerinizi koruyun. Oyun tahtasında iki turu ilk tamamlayan kazanır."
+      ],
+      "price": "Ücretsiz indirme · İsteğe bağlı uygulama içi satın alımlar",
+      "offline": "Çevrimdışı",
+      "two": "2 oyuncu",
+      "one": "1 telefon",
+      "packDescriptions": [
+        "İlk buluşmaya uygun, tatlı bir heyecan uyandıran hafif sorularla sohbete başlayın.",
+        "Biraz daha cesur sorularla birbirinizle flört edin.",
+        "Bu sorular, en özel tercihlerini konuşmak isteyen yetişkin çiftler için hazırlandı.",
+        "Ruh hâlinize göre farklı türde soruları ve görevleri bir arada deneyin.",
+        "İlişkinizde sözünü açmakta zorlandığınız konuları konuşun.",
+        "Evlenmeden önce para, aile ve her birinizin önem verdiği değerler üzerine konuşun.",
+        "Evlilik hayatınızın gündelik ayrıntılarına yeni bir gözle bakın.",
+        "Seyahatte gittiğiniz yeri keşfederken görevleri birlikte yerine getirin.",
+        "Bu görevlerde konuşmaktan çok harekete geçmek ön planda.",
+        "İki seçenekten birini seçin ve nedenini birbirinize anlatın."
+      ]
+    },
+    "vi": {
+      "title": "Love Marble · Board game dành cho các cặp đôi",
+      "intro": "Love Marble là board game dành cho các cặp đôi, cho phép hai bạn chơi cùng nhau trên một điện thoại mà không cần mạng. Hãy lần lượt tung xúc xắc để trả lời câu hỏi hoặc thực hiện thử thách.",
+      "steps": [
+        "Ngồi cạnh nhau và nhập biệt danh của mỗi người.",
+        "Lần lượt tung xúc xắc. Tùy vào ô dừng chân, bạn sẽ nhận được thẻ câu hỏi, thử thách hoặc phần thưởng.",
+        "Hãy giữ những trái tim của mình. Ai đi hết hai vòng bàn cờ trước sẽ thắng."
+      ],
+      "price": "Tải miễn phí · Có tùy chọn mua trong ứng dụng",
+      "offline": "Ngoại tuyến",
+      "two": "2 người chơi",
+      "one": "1 điện thoại",
+      "packDescriptions": [
+        "Mở đầu buổi hẹn đầu tiên bằng những câu hỏi nhẹ nhàng pha chút lãng mạn.",
+        "Thử tán tỉnh nhau bằng những câu hỏi táo bạo hơn một chút.",
+        "Những câu hỏi này dành cho các cặp đôi trưởng thành muốn chia sẻ những sở thích riêng tư nhất.",
+        "Xen kẽ các câu hỏi và thử thách với nhiều sắc thái khác nhau tùy tâm trạng.",
+        "Cùng trò chuyện về những điều khó mở lời trong chuyện tình cảm.",
+        "Trước khi kết hôn, hãy cùng nói về tiền bạc, gia đình và những giá trị mỗi người coi trọng.",
+        "Nhìn lại những điều quen thuộc trong cuộc sống vợ chồng dưới một góc nhìn mới.",
+        "Cùng nhau thực hiện các thử thách khi khám phá điểm đến trong chuyến đi.",
+        "Với những thử thách này, cả hai sẽ làm nhiều hơn nói.",
+        "Mỗi người chọn một trong hai phương án rồi chia sẻ lý do với nhau."
+      ]
+    },
+    "th": {
+      "title": "Love Marble · บอร์ดเกมสำหรับคู่รัก",
+      "intro": "Love Marble เป็นบอร์ดเกมสำหรับคู่รักที่เล่นออฟไลน์ด้วยกันสองคนได้บนมือถือเครื่องเดียว ผลัดกันทอยลูกเต๋าเพื่อตอบคำถามหรือทำภารกิจ",
+      "steps": [
+        "นั่งข้างกันแล้วใส่ชื่อเล่นของทั้งสองคน",
+        "ผลัดกันทอยลูกเต๋า ช่องที่เดินไปหยุดจะกำหนดว่าจะได้การ์ดคำถาม ภารกิจ หรือรางวัล",
+        "รักษาหัวใจไว้ให้ดี ใครเดินครบสองรอบกระดานก่อนเป็นผู้ชนะ"
+      ],
+      "price": "ดาวน์โหลดฟรี · เลือกซื้อเพิ่มเติมในแอปได้",
+      "offline": "ออฟไลน์",
+      "two": "2 ผู้เล่น",
+      "one": "มือถือ 1 เครื่อง",
+      "packDescriptions": [
+        "เริ่มเดตแรกด้วยคำถามสบาย ๆ ที่ชวนให้ใจเต้นนิด ๆ",
+        "ลองจีบกันด้วยคำถามที่กล้าขึ้นอีกนิด",
+        "คำถามสำหรับคู่รักวัยผู้ใหญ่ที่อยากคุยกันเรื่องความชอบที่เป็นส่วนตัวที่สุด",
+        "สลับกันเล่นทั้งคำถามและภารกิจหลากหลายแนวให้เข้ากับบรรยากาศ",
+        "ชวนกันคุยเรื่องความสัมพันธ์ที่ปกติอาจเปิดประเด็นได้ยาก",
+        "ก่อนแต่งงาน ลองคุยกันเรื่องเงิน ครอบครัว และสิ่งที่แต่ละคนให้ความสำคัญ",
+        "ลองมองเรื่องเล็ก ๆ ที่คุ้นเคยในชีวิตหลังแต่งงานด้วยมุมมองใหม่",
+        "ทำภารกิจด้วยกันสองคนระหว่างสำรวจสถานที่ที่ไปเที่ยว",
+        "ลองทำภารกิจที่เน้นลงมือทำมากกว่าพูดคุย",
+        "เลือกหนึ่งในสองตัวเลือกแล้วผลัดกันเล่าเหตุผลให้กันฟัง"
+      ]
+    },
+    "id": {
+      "title": "Love Marble · Permainan papan untuk pasangan",
+      "intro": "Love Marble adalah permainan papan untuk pasangan yang bisa dimainkan berdua di satu ponsel tanpa internet. Lempar dadu secara bergantian untuk menjawab pertanyaan atau menjalankan misi.",
+      "steps": [
+        "Duduk berdampingan dan masukkan nama panggilan masing-masing.",
+        "Lempar dadu secara bergantian. Petak tempatmu berhenti menentukan apakah kamu mendapat kartu pertanyaan, misi, atau hadiah.",
+        "Jaga hatimu. Siapa yang lebih dulu mengelilingi papan dua kali, dialah pemenangnya."
+      ],
+      "price": "Unduh gratis · Pembelian dalam aplikasi bersifat opsional",
+      "offline": "Tanpa internet",
+      "two": "2 pemain",
+      "one": "1 ponsel",
+      "packDescriptions": [
+        "Awali kencan pertama dengan pertanyaan ringan yang bikin sedikit berdebar.",
+        "Coba saling menggoda lewat pertanyaan yang sedikit lebih berani.",
+        "Pertanyaan ini ditujukan untuk pasangan dewasa yang ingin membicarakan selera paling pribadi mereka.",
+        "Cobalah beragam pertanyaan dan tantangan secara bergantian sesuai suasana hati.",
+        "Bicarakan hal-hal dalam hubungan yang biasanya sulit diutarakan.",
+        "Sebelum menikah, bicarakan keuangan, keluarga, dan nilai yang penting bagi masing-masing.",
+        "Lihat kembali rutinitas sehari-hari setelah menikah dari sudut pandang baru.",
+        "Coba tantangan berdua sambil menjelajahi tempat tujuan wisata.",
+        "Coba tantangan yang lebih banyak mengajak kalian beraksi daripada mengobrol.",
+        "Pilih satu dari dua opsi, lalu ceritakan alasan masing-masing."
+      ]
+    },
+    "hi": {
+      "title": "Love Marble (लव मार्बल) · कपल्स के लिए बोर्ड गेम",
+      "intro": "Love Marble कपल्स के लिए एक बोर्ड गेम है जिसे आप दोनों एक ही फ़ोन पर ऑफ़लाइन खेल सकते हैं। बारी-बारी से पासा फेंकें और सवालों के जवाब दें या चुनौतियाँ पूरी करें।",
+      "steps": [
+        "साथ बैठें और अपने-अपने निकनेम डालें।",
+        "बारी-बारी से पासा फेंकें। आप जिस खाने पर रुकेंगे, उसके हिसाब से आपको सवाल, चुनौती या इनाम का कार्ड मिलेगा।",
+        "अपने हार्ट बचाकर रखें। जो पहले बोर्ड के दो चक्कर पूरे करेगा, वही जीतेगा।"
+      ],
+      "price": "मुफ़्त डाउनलोड · ऐप में खरीदारी वैकल्पिक है",
+      "offline": "ऑफ़लाइन",
+      "two": "2 खिलाड़ी",
+      "one": "1 फ़ोन",
+      "packDescriptions": [
+        "पहली डेट पर हल्के-फुल्के, थोड़े रोमानी सवालों से बातचीत शुरू करें।",
+        "थोड़े और बेबाक सवालों के ज़रिए एक-दूसरे से फ़्लर्ट करें।",
+        "ये सवाल उन वयस्क जोड़ों के लिए हैं जो अपनी सबसे निजी पसंद के बारे में बात करना चाहते हैं।",
+        "मूड के हिसाब से अलग-अलग तरह के सवाल और चुनौतियाँ बारी-बारी से आज़माएँ।",
+        "अपने रिश्ते से जुड़ी उन बातों पर चर्चा करें जिन्हें छेड़ना अक्सर मुश्किल लगता है।",
+        "शादी से पहले पैसों, परिवार और अपने-अपने जीवन मूल्यों पर बात करें।",
+        "शादीशुदा ज़िंदगी की रोज़मर्रा की छोटी-छोटी बातों को नए नज़रिए से देखें।",
+        "सफ़र में नई जगह घूमते हुए साथ मिलकर चुनौतियाँ पूरी करें।",
+        "इन चुनौतियों में बातें कम और कुछ करके दिखाने के मौके ज़्यादा हैं।",
+        "दो विकल्पों में से एक चुनें और एक-दूसरे को अपने चुनाव की वजह बताएँ।"
+      ]
+    }
+  }
+}

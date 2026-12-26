@@ -1,366 +1,175 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CR1631KVER"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-    
-      gtag('config', 'G-CR1631KVER');
-    </script>
-    <meta charset="UTF-8">
-    <link rel="stylesheet" href="./css/lovemarble.css">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>러브 마블 - 커플을 위한 보드게임</title>
-    <meta name="description" content="오프라인 커플 보드게임(2인용). 주사위를 굴리고 미션을 수행하며 둘만의 친밀함을 쌓아보세요. iOS와 Android에서 이용 가능.">
-    
-    <link rel="icon" type="image/png" href="images/icon.png">
-    <link rel="apple-touch-icon" href="images/icon.png">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://terriongames.com/lovemarble.html">
-    <link rel="alternate" hreflang="x-default" href="https://terriongames.com/lovemarble.html" />
-    <link rel="alternate" hreflang="en" href="https://terriongames.com/lovemarble.html" />
-    <link rel="alternate" hreflang="ko" href="https://terriongames.com/lovemarble_ko.html" />
-    <link rel="alternate" hreflang="ja" href="https://terriongames.com/lovemarble_ja.html" />
-    <link rel="alternate" hreflang="zh-TW" href="https://terriongames.com/lovemarble_zh-TW.html" />
-    <link rel="alternate" hreflang="th" href="https://terriongames.com/lovemarble_th.html" />
-    <link rel="alternate" hreflang="vi" href="https://terriongames.com/lovemarble_vi.html" />
-    <link rel="alternate" hreflang="hi" href="https://terriongames.com/lovemarble_hi.html" />
-    <link rel="alternate" hreflang="id" href="https://terriongames.com/lovemarble_id.html" />
-    <link rel="alternate" hreflang="fr" href="https://terriongames.com/lovemarble_fr.html" />
-    <link rel="alternate" hreflang="de" href="https://terriongames.com/lovemarble_de.html" />
-    <link rel="alternate" hreflang="es-ES" href="https://terriongames.com/lovemarble_es-ES.html" />
-    <link rel="alternate" hreflang="es-MX" href="https://terriongames.com/lovemarble_es-MX.html" />
-    <link rel="alternate" hreflang="pt-BR" href="https://terriongames.com/lovemarble_pt-BR.html" />
-    <link rel="alternate" hreflang="it" href="https://terriongames.com/lovemarble_it.html" />
-    <link rel="alternate" hreflang="ru" href="https://terriongames.com/lovemarble_ru.html" />
-    <link rel="alternate" hreflang="tr" href="https://terriongames.com/lovemarble_tr.html" />
-    <meta property="og:title" content="러브 마블 - 커플 보드게임">
-    <meta property="og:description" content="커플을 위한 궁극의 보드게임으로 로맨스에 불을 지펴보세요! 16개 언어 지원, 100% 개인 정보 보호.">
-    <meta property="og:image" content="https://terriongames.com/images/banner.jpg">
-    
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="러브 마블 - 로맨스에 불을 지펴보세요">
-    <meta name="twitter:description" content="커플을 위한 최고의 보드게임. 주사위를 굴리고 지금 여정을 시작하세요!">
-    <meta name="twitter:image" content="https://terriongames.com/images/og-image.jpg">
-
-    <script type="application/ld+json">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>러브마블 | 휴대폰 한 대로 즐기는 오프라인 커플 보드게임 | Terrion Games</title>
+<meta name="description" content="러브마블은 둘이 휴대폰 한 대로 즐기는 오프라인 커플 보드게임입니다. 번갈아 주사위를 굴리고 도착한 칸에서 질문에 답하거나 미션에 도전하세요.">
+<meta name="theme-color" content="#130b27">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="https://terriongames.com/lovemarble_ko.html">
+<link rel="alternate" hreflang="en" href="https://terriongames.com/lovemarble.html">
+<link rel="alternate" hreflang="ko" href="https://terriongames.com/lovemarble_ko.html">
+<link rel="alternate" hreflang="ja" href="https://terriongames.com/lovemarble_ja.html">
+<link rel="alternate" hreflang="zh-TW" href="https://terriongames.com/lovemarble_zh-TW.html">
+<link rel="alternate" hreflang="es-ES" href="https://terriongames.com/lovemarble_es-ES.html">
+<link rel="alternate" hreflang="es-MX" href="https://terriongames.com/lovemarble_es-MX.html">
+<link rel="alternate" hreflang="pt-BR" href="https://terriongames.com/lovemarble_pt-BR.html">
+<link rel="alternate" hreflang="fr" href="https://terriongames.com/lovemarble_fr.html">
+<link rel="alternate" hreflang="de" href="https://terriongames.com/lovemarble_de.html">
+<link rel="alternate" hreflang="it" href="https://terriongames.com/lovemarble_it.html">
+<link rel="alternate" hreflang="ru" href="https://terriongames.com/lovemarble_ru.html">
+<link rel="alternate" hreflang="tr" href="https://terriongames.com/lovemarble_tr.html">
+<link rel="alternate" hreflang="vi" href="https://terriongames.com/lovemarble_vi.html">
+<link rel="alternate" hreflang="th" href="https://terriongames.com/lovemarble_th.html">
+<link rel="alternate" hreflang="id" href="https://terriongames.com/lovemarble_id.html">
+<link rel="alternate" hreflang="hi" href="https://terriongames.com/lovemarble_hi.html">
+<link rel="alternate" hreflang="x-default" href="https://terriongames.com/lovemarble.html">
+<link rel="alternate" type="application/json" title="Terrion Games catalog" href="/games.json">
+<link rel="icon" href="/assets/terrion.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/images/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Terrion Games">
+<meta property="og:title" content="러브마블 | 휴대폰 한 대로 즐기는 오프라인 커플 보드게임 | Terrion Games">
+<meta property="og:description" content="러브마블은 둘이 휴대폰 한 대로 즐기는 오프라인 커플 보드게임입니다. 번갈아 주사위를 굴리고 도착한 칸에서 질문에 답하거나 미션에 도전하세요.">
+<meta property="og:url" content="https://terriongames.com/lovemarble_ko.html">
+<meta property="og:image" content="https://terriongames.com/assets/marble-night.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "LoveMarble",
-    "operatingSystem": "iOS, Android",
-    "applicationCategory": "GameApplication",
-    "genre": "Board Game",
-    "publisher": {
-        "@type": "Organization",
-        "name": "Terrion Games"  // 👈 개발사 이름 추가!
+      "@type": "Organization",
+      "@id": "https://terriongames.com/#studio",
+      "name": "Terrion Games",
+      "url": "https://terriongames.com/",
+      "email": "contact@terriongames.com"
     },
-    "image": "https://terriongames.com/icon.png", // 👈 게임 로고나 썸네일 URL 필수 추가!
-    "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD",
-
-    "description": "기본 게임(스위트 팩)은 100% 무료입니다. 프리미엄 확장팩과 평생 무료 패스($9.9)는 앱 내 구매로 이용 가능합니다."
+    {
+      "@type": "WebSite",
+      "@id": "https://terriongames.com/#website",
+      "url": "https://terriongames.com/",
+      "name": "Terrion Games",
+      "publisher": {
+        "@id": "https://terriongames.com/#studio"
+      }
     },
-
-    "description": "기기 한 대로 두 명이 함께 즐기는 오프라인 커플 보드게임. 주사위를 굴리고, 카드에 도착해 로맨틱한 미션과 질문을 완성하세요. 서버 연결이 필요 없습니다.",
-    "inLanguage": ["en", "ko", "ja", "zh-TW", "de", "fr", "es-ES", "es-MX", "pt-BR", "hi", "id", "it", "ru", "tr", "vi", "th"],
-
-    "url": "https://terriongames.com/lovemarble_ko.html"
+    {
+      "@type": [
+        "MobileApplication",
+        "VideoGame"
+      ],
+      "@id": "https://terriongames.com/lovemarble.html#app",
+      "name": "Love Marble",
+      "url": "https://terriongames.com/lovemarble_ko.html",
+      "description": "러브마블은 둘이 휴대폰 한 대로 즐기는 오프라인 커플 보드게임입니다. 번갈아 주사위를 굴리고 도착한 칸에서 질문에 답하거나 미션에 도전하세요.",
+      "applicationCategory": "GameApplication",
+      "genre": "Board game",
+      "operatingSystem": [
+        "iOS",
+        "Android"
+      ],
+      "numberOfPlayers": {
+        "@type": "QuantitativeValue",
+        "value": 2
+      },
+      "gamePlatform": [
+        "iOS",
+        "Android"
+      ],
+      "publisher": {
+        "@id": "https://terriongames.com/#studio"
+      },
+      "image": "https://terriongames.com/images/icon.png",
+      "downloadUrl": [
+        "https://apps.apple.com/app/id6758433860",
+        "https://play.google.com/store/apps/details?id=com.terriongames.lovemarble"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "description": "무료 다운로드 · 선택적 인앱 구매"
+      },
+      "alternateName": [
+        "러브마블",
+        "ラブマーブル"
+      ],
+      "screenshot": [
+        "https://terriongames.com/images/ko/screen_01.jpg",
+        "https://terriongames.com/images/ko/screen_02.jpg",
+        "https://terriongames.com/images/ko/screen_03.jpg",
+        "https://terriongames.com/images/ko/screen_04.jpg",
+        "https://terriongames.com/images/ko/screen_05.jpg"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://terriongames.com/lovemarble_ko.html#webpage",
+      "url": "https://terriongames.com/lovemarble_ko.html",
+      "name": "러브마블 | 휴대폰 한 대로 즐기는 오프라인 커플 보드게임",
+      "isPartOf": {
+        "@id": "https://terriongames.com/#website"
+      },
+      "inLanguage": "ko",
+      "description": "러브마블은 둘이 휴대폰 한 대로 즐기는 오프라인 커플 보드게임입니다. 번갈아 주사위를 굴리고 도착한 칸에서 질문에 답하거나 미션에 도전하세요.",
+      "mainEntity": {
+        "@id": "https://terriongames.com/lovemarble.html#app"
+      }
     }
-    </script>
-
-    <script>
-              document.addEventListener("DOMContentLoaded", function() {
-                // 1. 유저 기기 판별 (iPhone, iPad, iPod, Mac)
-                var isAppleDevice = /iPad|iPhone|iPod|Macintosh/i.test(navigator.userAgent);
-                
-                // 2. 애플 기기일 경우 구글 플레이 버튼 코드를 DOM에서 완전히 삭제
-                if (isAppleDevice) {
-                  var androidBtn = document.getElementById("android-link-btn");
-                  if (androidBtn) {
-                    androidBtn.remove(); 
-                  }
-                }
-              });
-        </script>
-        <script>
-      document.addEventListener('DOMContentLoaded', function() {
-        // GA4 이벤트 전송 후 페이지를 이동시키는 안전 장치 함수
-        function sendEventAndRedirect(e, eventName, locationInfo) {
-          e.preventDefault(); // 스토어로 바로 튕겨 나가는 현상 일단 정지
-          var targetUrl = e.currentTarget.href;
-          
-          // GA4로 클릭 데이터 발사
-          gtag('event', eventName, { 
-            'app_name': 'lovemarble',
-            'button_location': locationInfo
-          });
-    
-          // 0.3초(300ms) 뒤에 실제 스토어 링크로 이동 (데이터 쏠 시간 벌기)
-          setTimeout(function() {
-            if(targetUrl && targetUrl !== '#' && !targetUrl.startsWith('javascript')) {
-              window.location.href = targetUrl;
-            }
-          }, 300);
-        }
-    
-        // 1. 인덱스 페이지 버튼 세팅
-        var indexIosBtn = document.getElementById('index-ios-btn');
-        if(indexIosBtn) indexIosBtn.addEventListener('click', function(e) { sendEventAndRedirect(e, 'click_appstore', 'index_page'); });
-    
-        var indexAndroidBtn = document.getElementById('index-android-btn');
-        if(indexAndroidBtn) indexAndroidBtn.addEventListener('click', function(e) { sendEventAndRedirect(e, 'click_googleplay', 'index_page'); });
-    
-        // 2. 상세 페이지 버튼 세팅
-        var detailIosBtn = document.getElementById('ios-link-btn');
-        if(detailIosBtn) detailIosBtn.addEventListener('click', function(e) { sendEventAndRedirect(e, 'click_appstore', 'detail_page'); });
-    
-        var detailAndroidBtn = document.getElementById('android-link-btn');
-        if(detailAndroidBtn) detailAndroidBtn.addEventListener('click', function(e) { sendEventAndRedirect(e, 'click_googleplay', 'detail_page'); });
-      });
-    </script>
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;500&family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
-
-    
-    
-    
-    
+  ]
+}</script>
+<script defer src="/assets/site.js"></script>
 </head>
-<body>
-
-    <nav class="nav-bar">
-        <a href="./index.html" class="back-link">&lt; TERRION 홈</a>
-        <div class="nav-logo">TERRION</div>
-    </nav>
-
-    <header class="hero">
-        <div class="hero-content">
-            <h1 class="game-title">Love <span>Marble</span></h1>
-            <p style="font-size: 1.2rem; color: var(--text-secondary);">주사위를 굴리고, 분위기를 확 끌어올려 보세요.</p>
-            
-            <div id="hero-banner-area" class="img-container">
-                <span class="alt-text">메인 배너 로딩 중...</span>
-            </div>
-
-            <a href="#download" id="hero-down-btn" class="btn">지금 플레이</a>
-        </div>
-    </header>
-
-    <section class="section" style="padding-left:0; padding-right:0;">
-        <h2 class="section-title"><span>게임 화면 미리보기</span></h2>
-        <p style="text-align: center; margin-bottom: 30px; color: var(--text-secondary); font-family: 'Fira Code', monospace;">
-            <span class="pc-msg">&lt; 화살표 클릭하여 스크롤 &gt;</span>
-            <span class="mobile-msg">왼쪽으로 스와이프하여 확인 -></span>
-        </p>
-        
-        <div class="gallery-wrapper">
-            <button class="scroll-btn" onclick="scrollGallery(-1)">&#10094;</button>
-            
-            <div id="screenshot-gallery">
-                </div>
-            
-            <button class="scroll-btn" onclick="scrollGallery(1)">&#10095;</button>
-        </div>
-    </section>
-
-    <section class="section">
-        <h2 class="section-title"><span>카드 팩 컬렉션</span></h2>
-        <div class="feature-grid">
-            <div class="feature-card" style="border-top: 3px solid #ff9ecd;">
-                <h3 style="color: #ff9ecd;">🍭 스위트</h3> <span class="subtitle">로맨틱한 불꽃</span> <p>첫 데이트의 심쿵하던 설렘, 기억하시나요? 달콤한 대화와 로맨틱한 스킨십에 푹 빠져보세요!</p>
-            </div>
-            <div class="feature-card" style="border-top: 3px solid #ff0055;">
-                <h3 style="color: #ff0055;">🔥 핫</h3> <span class="subtitle">분위기 후끈!</span> <p>분위기가 좀 달아오르나요? 심장을 요동치게 만들 아찔한 질문들을 준비하세요.</p>
-            </div>
-            <div class="feature-card" style="border-top: 3px solid #bd00ff;">
-                <h3 style="color: #bd00ff;">🌶️ 스파이시</h3> <span class="subtitle">오늘 밤의 판타지</span> <p>오늘 밤 잠들 생각 마세요! 깊숙이 숨겨둔 서로의 욕망을 봉인 해제할 시간입니다.</p>
-            </div>
-             <div class="feature-card" style="border-top: 3px solid #ffd700;">
-                <h3 style="color: #ffd700;">🍽️ 풀 코스</h3> <span class="subtitle">궁극의 경험</span> <p>무엇을 고를지 고민되나요? 전부 다 즐겨보세요! 러브마블이 선사하는 완벽한 여정.</p>
-            </div>
-             <div class="feature-card" style="border-top: 3px solid #555;">
-                <h3 style="color: #aaa;">📦 판도라의 상자</h3> <span class="subtitle">위험한 비밀</span> <p>때로는 진실이 더 매혹적인 법... 금기된 주제들이 담긴 상자를 열어볼 용기가 있나요?</p>
-            </div>
-             <div class="feature-card" style="border-top: 3px solid #fff;">
-                <h3 style="color: #fff;">💍 웨딩 퀴즈</h3> <span class="subtitle">영원을 위한 준비</p> </span> <p>재정, 자녀, 가치관까지! 현실 고증 100% 모의고사로 서로의 궁합을 테스트해 보세요.</p>
-            </div>
-             <div class="feature-card" style="border-top: 3px solid #00ff9d;">
-                <h3 style="color: #00ff9d;">🏡 매리드 팩</h3> <span class="subtitle">불꽃의 재점화</span> <p>지루한 일상에서 벗어나 잊고 있던 로맨스를 다시 발견하세요!</p>
-            </div>
-             <div class="feature-card" style="border-top: 3px solid #00f2ff;">
-                <h3 style="color: #00f2ff;">✈️ 로맨틱 여행</h3> <span class="subtitle">잊지 못할 밤</span> <p>여행지의 밤을 로맨틱한 미션들로 더욱 특별하고 뜨겁게 만들어보세요.</p>
-            </div>
-             <div class="feature-card" style="border-top: 3px solid #ff3333;">
-                <h3 style="color: #ff3333;">⚡ 올 액션 팩</h3> <span class="subtitle">말보단 행동으로!</span> <p>100% 스킨십과 행동 미션으로 꽉 채웠습니다. 가벼운 수다는 생략하세요!</p>
-            </div>
-             <div class="feature-card" style="border-top: 3px solid #ff8800;">
-                <h3 style="color: #ff8800;">⚖️ 밸런스 게임</h3> <span class="subtitle">A 할래 vs B 할래?</span> <p>극강의 딜레마 카드 모음! 끊이지 않는 대화의 불씨를 지펴보세요.</p>
-            </div>
-</div>
-</section>
-
-
-    <section id="download" class="download-section">
-        <h2 style="font-size: 2.5rem; margin-bottom: 20px; font-weight: 900;">달릴 준비, 되셨나요?</h2>
-        <p style="margin-bottom: 40px; color: var(--text-secondary); font-size: 1.1rem;">iOS 및 Android에서 이용 가능</p>
-        
-        <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 20px; align-items: center;">
-            
-            <a href="#" id="ios-link-btn" class="store-btn">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" alt="App Store에서 다운로드">
-            </a>
-    
-            <a href="#" id="android-link-btn" class="store-btn">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play에서 다운로드">
-            </a>
-    
-        </div>
-    </section>
-
-    <style>
-        .store-btn {
-            display: inline-block;
-            transition: transform 0.3s ease;
-            /* overflow: hidden;  <-- SVG는 자체 모양이 있어서 굳이 안 잘라도 됩니다 */
-        }
-        .store-btn:hover {
-            transform: scale(1.05);
-            filter: drop-shadow(0 0 15px rgba(255,255,255,0.3));
-        }
-        
-        .store-btn img {
-            height: 60px; /* 두 버튼 높이 강제 통일 */
-            width: auto;  /* 비율 유지 */
-            display: block; /* 하단 미세한 여백 제거 */
-        }
-    </style>
-
-    <footer>
-        <div class="lang-links">
-            <a href="./lovemarble.html">English</a>
-            <a href="./lovemarble_ko.html">한국어</a>
-            <a href="./lovemarble_ja.html">日本語</a>
-            <a href="./lovemarble_zh-TW.html">繁體中文</a>
-            <a href="./lovemarble_es-ES.html">Español (ES)</a>
-            <a href="./lovemarble_es-MX.html">Español (MX)</a>
-            <a href="./lovemarble_pt-BR.html">Português (BR)</a>
-            <a href="./lovemarble_fr.html">Français</a>
-            <a href="./lovemarble_de.html">Deutsch</a>
-            <a href="./lovemarble_it.html">Italiano</a>
-            <a href="./lovemarble_ru.html">Русский</a>
-            <a href="./lovemarble_tr.html">Türkçe</a>
-            <a href="./lovemarble_vi.html">Tiếng Việt</a>
-            <a href="./lovemarble_th.html">ไทย</a>
-            <a href="./lovemarble_id.html">Bahasa Indonesia</a>
-            <a href="./lovemarble_hi.html">हिन्दी</a>
-        </div>
-        &copy; 2026 TERRION Games. <br>
-        개발: Ian & Zonk.
-    </footer>
-
-    <script>
-        // ========================================================
-        // [1] 링크 설정: 여기에 스토어 주소를 넣으세요!
-        // ========================================================
-        const LINK_CONFIG = {
-            // 예시: "https://apps.apple.com/app/id12345678"
-            ios: "https://apps.apple.com/app/id6758433860",     
-            
-            // 예시: "https://play.google.com/store/apps/details?id=com.terrion.lovemarble"
-            android: "https://play.google.com/store/apps/details?id=com.terriongames.lovemarble"  
-        };
-
-        // ========================================================
-        // [2] 이미지 설정: 파일명을 적으세요 (images 폴더 기준)
-        // ========================================================
-        const IMG_CONFIG = {
-            folder: "./images/ko/", 
-            banner: "banner.jpg",   
-            screenshots: [
-                "screen_01.jpg",
-                "screen_02.jpg",
-                "screen_03.jpg",
-                "screen_04.jpg",
-                "screen_05.jpg"
-            ]
-        };
-
-
-        // ========================================================
-        // [3] 시스템 로직 (PC 스크롤 + 링크 적용)
-        // ========================================================
-        
-        // 갤러리 스크롤 함수 (화살표 버튼용)
-        function scrollGallery(direction) {
-            const gallery = document.getElementById('screenshot-gallery');
-            const scrollAmount = 400; // 한 번 클릭할 때 스크롤되는 양
-            if (gallery) {
-                gallery.scrollBy({ left: direction * scrollAmount, behavior: 'smooth' });
-            }
-        }
-
-        document.addEventListener("DOMContentLoaded", () => {
-            
-            // --- A. 링크 적용 ---
-            const iosBtn = document.getElementById('ios-link-btn');
-            const androidBtn = document.getElementById('android-link-btn');
-            const heroBtn = document.getElementById('hero-down-btn');
-
-            if (LINK_CONFIG.ios !== "#") {
-                if(iosBtn) iosBtn.href = LINK_CONFIG.ios;
-                // 상단 Play Now 버튼은 iOS 우선 (원하면 android로 변경 가능)
-                //if(heroBtn) heroBtn.href = LINK_CONFIG.ios; 
-            }
-            if (LINK_CONFIG.android !== "#") {
-                if(androidBtn) androidBtn.href = LINK_CONFIG.android;
-            }
-
-            // --- B. 이미지 로드 (이전과 동일) ---
-            const bannerArea = document.getElementById('hero-banner-area');
-            if(bannerArea && IMG_CONFIG.banner) {
-                const img = document.createElement('img');
-                img.src = IMG_CONFIG.folder + IMG_CONFIG.banner;
-                img.className = 'fill-img';
-                img.alt = "메인 배너";
-                img.onload = () => img.classList.add('loaded');
-                bannerArea.appendChild(img);
-            }
-
-            const gallery = document.getElementById('screenshot-gallery');
-            if(gallery && IMG_CONFIG.screenshots.length > 0) {
-                IMG_CONFIG.screenshots.forEach((fileName, index) => {
-                    const itemDiv = document.createElement('div');
-                    itemDiv.className = 'screenshot-item';
-                    const img = document.createElement('img');
-                    img.src = IMG_CONFIG.folder + fileName;
-                    img.className = 'fill-img';
-                    img.alt = `스크린샷 ${index + 1}`;
-                    img.onload = () => img.classList.add('loaded');
-                    img.onerror = () => {
-                        console.warn("이미지 로드 실패:", img.src);
-                        itemDiv.innerHTML = `<span class="alt-text">[ ${fileName} 파일 없음 ]</span>`;
-                    };
-                    itemDiv.appendChild(img);
-                    gallery.appendChild(itemDiv);
-                });
-            }
-
-            // --- C. 안내 메시지 PC/Mobile 분기 ---
-            const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
-            const pcMsg = document.querySelector('.pc-msg');
-            const mobileMsg = document.querySelector('.mobile-msg');
-            
-            if(isMobile) {
-                if(pcMsg) pcMsg.style.display = 'none';
-            } else {
-                if(mobileMsg) mobileMsg.style.display = 'none';
-            }
-        });
-    </script>
+<body class="game" data-game="lovemarble">
+<header><div class="wrap top"><a class="brand" href="/ko/" aria-label="테리온 게임즈 홈">
+    <img src="/assets/terrion.svg" alt="" width="42" height="42"><span>Terrion Games</span></a>
+    <nav><a href="/lovemarble_ko.html">러브마블</a><a href="/lovemarble_ko.html#how">게임 방법</a><a href="/ko/#ideas">데이트 아이디어</a><a href="/lovemarble_ko.html#faq">자주 묻는 질문</a></nav>
+    <details class="picker"><summary aria-label="언어 · 한국어"><svg aria-hidden="true" class="i i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span>한국어</span><svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="popup"><a lang="en" hreflang="en" href="/lovemarble.html">English</a><a lang="ko" hreflang="ko" href="/lovemarble_ko.html" aria-current="page">한국어</a><a lang="ja" hreflang="ja" href="/lovemarble_ja.html">日本語</a><a lang="zh-TW" hreflang="zh-TW" href="/lovemarble_zh-TW.html">繁體中文</a><a lang="es-ES" hreflang="es-ES" href="/lovemarble_es-ES.html">Español (ES)</a><a lang="es-MX" hreflang="es-MX" href="/lovemarble_es-MX.html">Español (MX)</a><a lang="pt-BR" hreflang="pt-BR" href="/lovemarble_pt-BR.html">Português (BR)</a><a lang="fr" hreflang="fr" href="/lovemarble_fr.html">Français</a><a lang="de" hreflang="de" href="/lovemarble_de.html">Deutsch</a><a lang="it" hreflang="it" href="/lovemarble_it.html">Italiano</a><a lang="ru" hreflang="ru" href="/lovemarble_ru.html">Русский</a><a lang="tr" hreflang="tr" href="/lovemarble_tr.html">Türkçe</a><a lang="vi" hreflang="vi" href="/lovemarble_vi.html">Tiếng Việt</a><a lang="th" hreflang="th" href="/lovemarble_th.html">ไทย</a><a lang="id" hreflang="id" href="/lovemarble_id.html">Bahasa Indonesia</a><a lang="hi" hreflang="hi" href="/lovemarble_hi.html">हिन्दी</a></div></details>
+    <details class="small-nav"><summary aria-label="러브마블 홈"><svg aria-hidden="true" class="i i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary><div class="popup"><a href="/lovemarble_ko.html">러브마블</a><a href="/lovemarble_ko.html#how">게임 방법</a><a href="/ko/#ideas">데이트 아이디어</a><a href="/lovemarble_ko.html#faq">자주 묻는 질문</a></div></details>
+    </div></header>
+<main><section class="hero" id="download">
+    <img class="world" src="/assets/marble-night.webp" fetchpriority="high" alt="">
+    <div class="wrap"><div class="copy"><div class="specs"><span><svg aria-hidden="true" class="i i-two" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="3.4"/><path d="M2 20v-1a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v1M16 4a3.5 3.5 0 0 1 0 6.6M18 14q4 1 4 6"/></svg>2인</span><span><svg aria-hidden="true" class="i i-one" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18.5h2"/></svg>휴대폰 1대</span><span><svg aria-hidden="true" class="i i-offline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 3 18 18M2 8a16 16 0 0 1 3.1-2M9.5 4a16 16 0 0 1 12.5 4M5 12a10 10 0 0 1 4-2.4M15 9.5q2 .6 4 2.5M8 16a6 6 0 0 1 7.8 0M12 20h.01"/></svg>오프라인</span></div>
+    <h1 class="game-name">Love <span>Marble</span></h1>
+    <p class="pitch">러브마블은 둘이 휴대폰 한 대로 즐기는 오프라인 커플 보드게임입니다. 번갈아 주사위를 굴리고 도착한 칸에서 질문에 답하거나 미션에 도전하세요.</p>
+    <div class="stores"><a href="https://apps.apple.com/app/id6758433860" data-game="lovemarble" data-store="ios" data-slot="hero" aria-label="러브마블 · App Store"><img src="/assets/app-store.svg" width="162" height="48" alt="App Store"></a><a href="https://play.google.com/store/apps/details?id=com.terriongames.lovemarble" data-game="lovemarble" data-store="android" data-slot="hero" aria-label="러브마블 · Google Play"><img src="/assets/google-play.svg" width="162" height="48" alt="Google Play"></a></div><p class="price">무료 다운로드 · 선택적 인앱 구매</p></div></div></section><section class="wrap how" id="how"><h2><svg aria-hidden="true" class="i i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" fill="currentColor" d="M10 1C8.8 8.4 8 9.8 1 11.7c7.5 1.7 8.1 3.1 9 11.3 1.4-8.3 2.5-9.5 9-11.3C12.3 10 11.1 8.4 10 1Zm10 0c-.5 3-.9 3.4-3.7 4 2.6.6 3.3 1.3 3.7 4 .4-2.7.9-3.4 4-4-3.1-.6-3.6-1-4-4Z"/></svg>게임 방법</h2><ol><li>나란히 앉아 각자 별명을 입력하고 둘 다 마음에 드는 팩을 골라요.</li><li>번갈아 주사위를 굴려요. 도착한 칸에 따라 질문, 미션, 보상 카드가 나와요.</li><li>하트를 지키면서 보드판을 먼저 두 바퀴 돌면 이겨요.</li></ol></section><section class="wrap preview" id="preview"><div class="bar"><h2>게임 화면</h2><div class="controls" hidden><button class="circle" data-slide="prev" aria-label="이전"><svg aria-hidden="true" class="i i-prev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><button class="circle" data-slide="next" aria-label="다음"><svg aria-hidden="true" class="i i-next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div></div>
+        <div class="slides"><a href="/images/ko/screen_01.jpg"><img src="/images/ko/screen_01.jpg" alt="보드 위의 하트 캐릭터" loading="lazy" width="2796" height="1290"></a><a href="/images/ko/screen_02.jpg"><img src="/images/ko/screen_02.jpg" alt="주사위 버튼과 보드판" loading="lazy" width="2796" height="1290"></a><a href="/images/ko/screen_03.jpg"><img src="/images/ko/screen_03.jpg" alt="카드 팩 선택 화면" loading="lazy" width="2796" height="1290"></a><a href="/images/ko/screen_04.jpg"><img src="/images/ko/screen_04.jpg" alt="질문과 행동 카드" loading="lazy" width="2796" height="1290"></a><a href="/images/ko/screen_05.jpg"><img src="/images/ko/screen_05.jpg" alt="테마별 카드 팩" loading="lazy" width="2796" height="1290"></a></div><dialog class="lightbox" aria-label="게임 화면"><button class="circle close" data-close aria-label="닫기"><svg aria-hidden="true" class="i i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M6 18 18 6"/></svg></button><img alt=""><button class="circle" data-slide="prev" aria-label="이전"><svg aria-hidden="true" class="i i-prev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><button class="circle" data-slide="next" aria-label="다음"><svg aria-hidden="true" class="i i-next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></dialog></section><section class="wrap packs" id="packs"><h2>카드 팩</h2><div><details><summary>스위트<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>첫 데이트에 어울리는 가볍고 설레는 질문으로 대화를 시작해 보세요.</p></details><details><summary>핫<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>조금 더 대담한 질문으로 서로에게 호감을 표현해 보세요.</p></details><details><summary>스파이시<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>성인 커플이 둘만의 가장 사적인 취향을 이야기하는 질문들이에요.</p></details><details><summary>풀 코스<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>여러 분위기의 질문과 미션을 번갈아 즐겨 보세요.</p></details><details><summary>판도라의 상자<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>평소 쉽게 꺼내지 못한 연애 이야기를 나눠 보세요.</p></details><details><summary>웨딩 퀴즈<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>결혼 전 돈과 가족, 서로의 가치관에 대해 이야기해 보세요.</p></details><details><summary>매리드 팩<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>부부로 함께하는 익숙한 일상을 새로운 눈으로 바라보세요.</p></details><details><summary>로맨틱 여행<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>여행지에서 둘이 함께 미션에 도전해 보세요.</p></details><details><summary>올 액션<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>말보다 행동이 필요한 미션에 도전해 보세요.</p></details><details><summary>밸런스 게임<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>두 가지 중 하나를 고르고 서로의 선택에 담긴 이유를 들어 보세요.</p></details></div></section><section class="wrap faq" id="faq"><h2>자주 묻는 질문</h2><div><details><summary>휴대폰 한 대로 둘이 할 수 있나요?<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>네. 한 사람만 러브마블을 설치하면 같은 화면을 보면서 번갈아 플레이할 수 있어요.</p></details><details><summary>인터넷이 안 되는 곳에서도 되나요?<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>기본 보드게임은 오프라인에서 즐길 수 있어요. 여행 전 앱을 설치하고 원하는 팩을 미리 열어 보세요. 구매와 구매 복원에는 인터넷 연결이 필요해요.</p></details><details><summary>장거리 커플도 각자 휴대폰으로 접속할 수 있나요?<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>러브마블은 같은 장소에서 함께하는 대면 게임이에요. 영상 통화 중이라면 커플 질문 가이드에서 한 가지씩 골라 서로에게 읽어 주세요.</p></details><details><summary>무료로 플레이할 수 있나요?<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>러브마블은 무료로 설치하고 스위트 팩으로 시작할 수 있어요. 추가 팩과 패스는 앱에서 선택해 구매할 수 있어요. 최신 가격과 이용 조건은 해당 국가의 스토어와 결제 화면에서 확인해 주세요.</p></details><details><summary>어떤 팩으로 시작하면 좋을까요?<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>처음엔 가벼운 스위트 팩을, 두 가지 선택지를 두고 이야기하고 싶다면 밸런스 게임 팩을 추천해요. 먼저 둘 다 편한 수위를 정하고 원치 않는 질문이나 행동은 언제든 거절하세요. 이용 연령은 각 지역 스토어에서 확인해 주세요.</p></details></div></section><section class="wrap ideas" id="ideas">
+    <div class="bar"><h2><svg aria-hidden="true" class="i i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" fill="currentColor" d="M10 1C8.8 8.4 8 9.8 1 11.7c7.5 1.7 8.1 3.1 9 11.3 1.4-8.3 2.5-9.5 9-11.3C12.3 10 11.1 8.4 10 1Zm10 0c-.5 3-.9 3.4-3.7 4 2.6.6 3.3 1.3 3.7 4 .4-2.7.9-3.4 4-4-3.1-.6-3.6-1-4-4Z"/></svg>오늘의 데이트 아이디어</h2><div class="draw" hidden>
+    <button class="outline" data-draw><svg aria-hidden="true" class="i i-cards" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="4" width="12" height="17" rx="2" transform="rotate(10 14 12)"/><path d="m5 18-2-13q0-2 2-2l5-.8"/><path fill="currentColor" stroke="none" d="M14 11c-2.5-3.7-6 0-.5 4.3 6-3 3.8-7.3.5-4.3Z"/></svg>질문 뽑기</button>
+    <dialog aria-labelledby="prompt-title" class="deck">
+    <button class="circle close" aria-label="닫기" data-close><svg aria-hidden="true" class="i i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+    <h3 id="prompt-title">둘이 나눌 질문</h3>
+    <p aria-live="polite"></p><button class="primary" data-draw>다음 질문<svg aria-hidden="true" class="i i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+    <a href="/ko/date-ideas/questions-for-couples/#list">질문 12개 모두 보기</a>
+    <script type="application/json">[
+  "어릴 때 살던 동네에서 나한테 딱 한 곳만 보여줄 수 있다면 어디로 데려갈 거야?",
+  "최근에 시간 가는 줄 모르고 푹 빠져서 한 일이 뭐야?",
+  "네 단짝이 편의점에 들렀다면 널 위해 묻지도 않고 사 올 간식은 뭐야?",
+  "평일 하루 중 딱 10분을 한 시간으로 늘릴 수 있다면 언제가 좋아?",
+  "이번 주에 누가 해 준 작은 일 덕분에 한결 수월해진 순간이 있었어?",
+  "긴 하루를 마치고 집에 왔을 때 뭘 해야 비로소 나답게 쉴 수 있어?",
+  "우리 데이트 중에 계획이 너무 엉뚱하게 꼬여서 오히려 다시 해 보고 싶은 날은 언제야?",
+  "아무도 찍어 두지 않은 우리 모습을 딱 5초만 영상으로 남길 수 있다면 어떤 장면이야?",
+  "우리끼리는 말만 꺼내도 웃긴데 남들은 못 알아들을 말이 뭐야? 처음엔 어떻게 생겼지?",
+  "우리가 어느 가게의 단골이 된다면 어떤 곳일까? 사장님은 우리에 대해 뭘 기억하실까?",
+  "1년 뒤에 우리 둘이 손발이 척척 맞아서 주변 사람들이 놀랄 만한 일이 있다면 뭐가 좋을까?",
+  "둘 다 좋아할 만한 느긋한 일요일을 떠올려 봐. 아침을 먹고 제일 먼저 뭘 할까?"
+]</script></dialog></div></div>
+    <div class="stories"><a class="story" href="/ko/date-ideas/at-home-date-night/">
+        <div class="cover"><img loading="lazy" width="724" height="724" src="/assets/date-0.webp" alt=""></div>
+        <div class="caption"><h3>소파에서 즐기는 30분 집 데이트, 준비물 없이 둘이 노는 법</h3><svg aria-hidden="true" class="i i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div></a><a class="story" href="/ko/date-ideas/questions-for-couples/">
+        <div class="cover"><img loading="lazy" width="724" height="724" src="/assets/date-1.webp" alt=""></div>
+        <div class="caption"><h3>둘만의 이야기를 꺼내는 커플 질문 12가지</h3><svg aria-hidden="true" class="i i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div></a><a class="story" href="/ko/date-ideas/offline-travel-games/">
+        <div class="cover"><img loading="lazy" width="724" height="724" src="/assets/date-2.webp" alt=""></div>
+        <div class="caption"><h3>비행기와 기차에서 둘이 조용히 즐기는 오프라인 게임 3가지</h3><svg aria-hidden="true" class="i i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div></a></div></section><section class="wrap bottom"><h2>러브마블 · 다운로드</h2><div class="stores"><a href="https://apps.apple.com/app/id6758433860" data-game="lovemarble" data-store="ios" data-slot="footer" aria-label="러브마블 · App Store"><img src="/assets/app-store.svg" width="162" height="48" alt="App Store"></a><a href="https://play.google.com/store/apps/details?id=com.terriongames.lovemarble" data-game="lovemarble" data-store="android" data-slot="footer" aria-label="러브마블 · Google Play"><img src="/assets/google-play.svg" width="162" height="48" alt="Google Play"></a></div><p class="price">무료 다운로드 · 선택적 인앱 구매</p></section></main>
+<footer><div class="wrap foot"><a class="brand" href="/ko/" aria-label="테리온 게임즈 홈">
+    <img src="/assets/terrion.svg" alt="" width="42" height="42"><span>Terrion Games</span></a>
+    <a href="mailto:contact@terriongames.com">contact@terriongames.com</a>
+    <a href="/privacy.html">개인정보처리방침</a>
+    <small>© 2026 Terrion Games · 대한민국 천안시</small>
+    </div></footer>
 </body>
 </html>

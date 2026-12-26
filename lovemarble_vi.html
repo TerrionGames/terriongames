@@ -1,362 +1,147 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="vi">
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CR1631KVER"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-    
-      gtag('config', 'G-CR1631KVER');
-    </script>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Love Marble - Trò chơi cặp đôi tối thượng</title>
-    <meta name="description" content="Trò chơi bàn offline cho cặp đôi (2 người). Lắc xúc xắc, hoàn thành nhiệm vụ và xây dựng sự thân mật. Có trên iOS & Android.">
-    
-    <link rel="icon" type="image/png" href="images/icon.png">
-    <link rel="apple-touch-icon" href="images/icon.png">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://terriongames.com/lovemarble.html">
-    <link rel="alternate" hreflang="x-default" href="https://terriongames.com/lovemarble.html" />
-    <link rel="alternate" hreflang="en" href="https://terriongames.com/lovemarble.html" />
-    <link rel="alternate" hreflang="ko" href="https://terriongames.com/lovemarble_ko.html" />
-    <link rel="alternate" hreflang="ja" href="https://terriongames.com/lovemarble_ja.html" />
-    <link rel="alternate" hreflang="zh-TW" href="https://terriongames.com/lovemarble_zh-TW.html" />
-    <link rel="alternate" hreflang="th" href="https://terriongames.com/lovemarble_th.html" />
-    <link rel="alternate" hreflang="vi" href="https://terriongames.com/lovemarble_vi.html" />
-    <link rel="alternate" hreflang="hi" href="https://terriongames.com/lovemarble_hi.html" />
-    <link rel="alternate" hreflang="id" href="https://terriongames.com/lovemarble_id.html" />
-    <link rel="alternate" hreflang="fr" href="https://terriongames.com/lovemarble_fr.html" />
-    <link rel="alternate" hreflang="de" href="https://terriongames.com/lovemarble_de.html" />
-    <link rel="alternate" hreflang="es-ES" href="https://terriongames.com/lovemarble_es-ES.html" />
-    <link rel="alternate" hreflang="es-MX" href="https://terriongames.com/lovemarble_es-MX.html" />
-    <link rel="alternate" hreflang="pt-BR" href="https://terriongames.com/lovemarble_pt-BR.html" />
-    <link rel="alternate" hreflang="it" href="https://terriongames.com/lovemarble_it.html" />
-    <link rel="alternate" hreflang="ru" href="https://terriongames.com/lovemarble_ru.html" />
-    <link rel="alternate" hreflang="tr" href="https://terriongames.com/lovemarble_tr.html" />
-    
-    <meta property="og:title" content="Love Marble - Trò chơi cho cặp đôi">
-    <meta property="og:description" content="Khơi dậy lãng mạn với trò chơi bàn tối thượng cho cặp đôi!">
-    <meta property="og:image" content="https://terriongames.com/images/banner.jpg">
-    
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Love Marble - Khơi dậy lãng mạn">
-    <meta name="twitter:description" content="Trò chơi bàn tốt nhất cho cặp đôi. Lắc xúc xắc và bắt đầu hành trình ngay!">
-    <meta name="twitter:image" content="https://terriongames.com/images/og-image.jpg">
-    <script type="application/ld+json">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Love Marble · Board game dành cho các cặp đôi | Terrion Games</title>
+<meta name="description" content="Love Marble là board game dành cho các cặp đôi, cho phép hai bạn chơi cùng nhau trên một điện thoại mà không cần mạng. Hãy lần lượt tung xúc xắc để trả lời câu hỏi hoặc thực hiện thử thách.">
+<meta name="theme-color" content="#130b27">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="https://terriongames.com/lovemarble_vi.html">
+<link rel="alternate" hreflang="en" href="https://terriongames.com/lovemarble.html">
+<link rel="alternate" hreflang="ko" href="https://terriongames.com/lovemarble_ko.html">
+<link rel="alternate" hreflang="ja" href="https://terriongames.com/lovemarble_ja.html">
+<link rel="alternate" hreflang="zh-TW" href="https://terriongames.com/lovemarble_zh-TW.html">
+<link rel="alternate" hreflang="es-ES" href="https://terriongames.com/lovemarble_es-ES.html">
+<link rel="alternate" hreflang="es-MX" href="https://terriongames.com/lovemarble_es-MX.html">
+<link rel="alternate" hreflang="pt-BR" href="https://terriongames.com/lovemarble_pt-BR.html">
+<link rel="alternate" hreflang="fr" href="https://terriongames.com/lovemarble_fr.html">
+<link rel="alternate" hreflang="de" href="https://terriongames.com/lovemarble_de.html">
+<link rel="alternate" hreflang="it" href="https://terriongames.com/lovemarble_it.html">
+<link rel="alternate" hreflang="ru" href="https://terriongames.com/lovemarble_ru.html">
+<link rel="alternate" hreflang="tr" href="https://terriongames.com/lovemarble_tr.html">
+<link rel="alternate" hreflang="vi" href="https://terriongames.com/lovemarble_vi.html">
+<link rel="alternate" hreflang="th" href="https://terriongames.com/lovemarble_th.html">
+<link rel="alternate" hreflang="id" href="https://terriongames.com/lovemarble_id.html">
+<link rel="alternate" hreflang="hi" href="https://terriongames.com/lovemarble_hi.html">
+<link rel="alternate" hreflang="x-default" href="https://terriongames.com/lovemarble.html">
+<link rel="alternate" type="application/json" title="Terrion Games catalog" href="/games.json">
+<link rel="icon" href="/assets/terrion.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/images/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Terrion Games">
+<meta property="og:title" content="Love Marble · Board game dành cho các cặp đôi | Terrion Games">
+<meta property="og:description" content="Love Marble là board game dành cho các cặp đôi, cho phép hai bạn chơi cùng nhau trên một điện thoại mà không cần mạng. Hãy lần lượt tung xúc xắc để trả lời câu hỏi hoặc thực hiện thử thách.">
+<meta property="og:url" content="https://terriongames.com/lovemarble_vi.html">
+<meta property="og:image" content="https://terriongames.com/assets/marble-night.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "LoveMarble",
-    "operatingSystem": "iOS, Android",
-    "applicationCategory": "GameApplication",
-    "genre": "Board Game",
-    "publisher": {
-        "@type": "Organization",
-        "name": "Terrion Games"  // 👈 개발사 이름 추가!
+      "@type": "Organization",
+      "@id": "https://terriongames.com/#studio",
+      "name": "Terrion Games",
+      "url": "https://terriongames.com/",
+      "email": "contact@terriongames.com"
     },
-    "image": "https://terriongames.com/icon.png", // 👈 게임 로고나 썸네일 URL 필수 추가!
-    "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD",
-
-    "description": "Trò chơi cơ bản (Gói Ngọt ngào) miễn phí 100%. Các gói mở rộng cao cấp và Thẻ miễn phí trọn đời ($9.9) có thể mua trong ứng dụng."
+    {
+      "@type": "WebSite",
+      "@id": "https://terriongames.com/#website",
+      "url": "https://terriongames.com/",
+      "name": "Terrion Games",
+      "publisher": {
+        "@id": "https://terriongames.com/#studio"
+      }
     },
-    "description": "Board game cặp đôi chơi ngoại tuyến trên cùng một thiết bị. Đổ xúc xắc, dừng ở các thẻ bài và hoàn thành những nhiệm vụ cũng như câu hỏi lãng mạn. Không cần kết nối máy chủ.",
-    "inLanguage": ["en", "ko", "ja", "zh-TW", "de", "fr", "es-ES", "es-MX", "pt-BR", "hi", "id", "it", "ru", "tr", "vi", "th"],
-
-    "url": "https://terriongames.com/lovemarble_vi.html"
+    {
+      "@type": [
+        "MobileApplication",
+        "VideoGame"
+      ],
+      "@id": "https://terriongames.com/lovemarble.html#app",
+      "name": "Love Marble",
+      "url": "https://terriongames.com/lovemarble_vi.html",
+      "description": "Love Marble là board game dành cho các cặp đôi, cho phép hai bạn chơi cùng nhau trên một điện thoại mà không cần mạng. Hãy lần lượt tung xúc xắc để trả lời câu hỏi hoặc thực hiện thử thách.",
+      "applicationCategory": "GameApplication",
+      "genre": "Board game",
+      "operatingSystem": [
+        "iOS",
+        "Android"
+      ],
+      "numberOfPlayers": {
+        "@type": "QuantitativeValue",
+        "value": 2
+      },
+      "gamePlatform": [
+        "iOS",
+        "Android"
+      ],
+      "publisher": {
+        "@id": "https://terriongames.com/#studio"
+      },
+      "image": "https://terriongames.com/images/icon.png",
+      "downloadUrl": [
+        "https://apps.apple.com/app/id6758433860",
+        "https://play.google.com/store/apps/details?id=com.terriongames.lovemarble"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "description": "Tải miễn phí · Có tùy chọn mua trong ứng dụng"
+      },
+      "alternateName": [
+        "러브마블",
+        "ラブマーブル"
+      ],
+      "screenshot": [
+        "https://terriongames.com/images/vi/screen_01.jpg",
+        "https://terriongames.com/images/vi/screen_02.jpg",
+        "https://terriongames.com/images/vi/screen_03.jpg",
+        "https://terriongames.com/images/vi/screen_04.jpg",
+        "https://terriongames.com/images/vi/screen_05.jpg"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://terriongames.com/lovemarble_vi.html#webpage",
+      "url": "https://terriongames.com/lovemarble_vi.html",
+      "name": "Love Marble · Board game dành cho các cặp đôi",
+      "isPartOf": {
+        "@id": "https://terriongames.com/#website"
+      },
+      "inLanguage": "vi",
+      "description": "Love Marble là board game dành cho các cặp đôi, cho phép hai bạn chơi cùng nhau trên một điện thoại mà không cần mạng. Hãy lần lượt tung xúc xắc để trả lời câu hỏi hoặc thực hiện thử thách.",
+      "mainEntity": {
+        "@id": "https://terriongames.com/lovemarble.html#app"
+      }
     }
-    </script>
-
-    <script>
-              document.addEventListener("DOMContentLoaded", function() {
-                // 1. 유저 기기 판별 (iPhone, iPad, iPod, Mac)
-                var isAppleDevice = /iPad|iPhone|iPod|Macintosh/i.test(navigator.userAgent);
-                
-                // 2. 애플 기기일 경우 구글 플레이 버튼 코드를 DOM에서 완전히 삭제
-                if (isAppleDevice) {
-                  var androidBtn = document.getElementById("android-link-btn");
-                  if (androidBtn) {
-                    androidBtn.remove(); 
-                  }
-                }
-              });
-        </script>
-        <script>
-      document.addEventListener('DOMContentLoaded', function() {
-        // GA4 이벤트 전송 후 페이지를 이동시키는 안전 장치 함수
-        function sendEventAndRedirect(e, eventName, locationInfo) {
-          e.preventDefault(); // 스토어로 바로 튕겨 나가는 현상 일단 정지
-          var targetUrl = e.currentTarget.href;
-          
-          // GA4로 클릭 데이터 발사
-          gtag('event', eventName, { 
-            'app_name': 'lovemarble',
-            'button_location': locationInfo
-          });
-    
-          // 0.3초(300ms) 뒤에 실제 스토어 링크로 이동 (데이터 쏠 시간 벌기)
-          setTimeout(function() {
-            if(targetUrl && targetUrl !== '#' && !targetUrl.startsWith('javascript')) {
-              window.location.href = targetUrl;
-            }
-          }, 300);
-        }
-    
-        // 1. 인덱스 페이지 버튼 세팅
-        var indexIosBtn = document.getElementById('index-ios-btn');
-        if(indexIosBtn) indexIosBtn.addEventListener('click', function(e) { sendEventAndRedirect(e, 'click_appstore', 'index_page'); });
-    
-        var indexAndroidBtn = document.getElementById('index-android-btn');
-        if(indexAndroidBtn) indexAndroidBtn.addEventListener('click', function(e) { sendEventAndRedirect(e, 'click_googleplay', 'index_page'); });
-    
-        // 2. 상세 페이지 버튼 세팅
-        var detailIosBtn = document.getElementById('ios-link-btn');
-        if(detailIosBtn) detailIosBtn.addEventListener('click', function(e) { sendEventAndRedirect(e, 'click_appstore', 'detail_page'); });
-    
-        var detailAndroidBtn = document.getElementById('android-link-btn');
-        if(detailAndroidBtn) detailAndroidBtn.addEventListener('click', function(e) { sendEventAndRedirect(e, 'click_googleplay', 'detail_page'); });
-      });
-    </script>
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;500&family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="./css/lovemarble.css">
-    
-    
+  ]
+}</script>
+<script defer src="/assets/site.js"></script>
 </head>
-<body>
-
-    <nav class="nav-bar">
-        <a href="./index.html" class="back-link">&lt; TERRION Home</a>
-        <div class="nav-logo">TERRION</div>
-    </nav>
-
-    <header class="hero">
-        <div class="hero-content">
-            <h1 class="game-title">Love <span>Marble</span></h1>
-            <p style="font-size: 1.2rem; color: var(--text-secondary);">Lắc xúc xắc. Khơi dậy lãng mạn.</p>
-            
-            <div id="hero-banner-area" class="img-container">
-                <span class="alt-text">Biểu ngữ chính Loading...</span>
-            </div>
-
-            <a href="#download" id="hero-down-btn" class="btn">Chơi ngay</a>
-        </div>
-    </header>
-
-    <section class="section" style="padding-left:0; padding-right:0;">
-        <h2 class="section-title"><span>Xem trước trong game</span></h2>
-        <p style="text-align: center; margin-bottom: 30px; color: var(--text-secondary); font-family: 'Fira Code', monospace;">
-            <span class="pc-msg">< Nhấn mũi tên để cuộn ></span>
-            <span class="mobile-msg">Vuốt sang trái để khám phá -></span>
-        </p>
-        
-        <div class="gallery-wrapper">
-            <button class="scroll-btn" onclick="scrollGallery(-1)">&#10094;</button>
-            
-            <div id="screenshot-gallery">
-                </div>
-            
-            <button class="scroll-btn" onclick="scrollGallery(1)">&#10095;</button>
-        </div>
-    </section>
-
-   <section class="section">
-        <h2 class="section-title"><span>Bộ sưu tập thẻ bài</span></h2>
-        <div class="feature-grid">
-            <div class="feature-card" style="border-top: 3px solid #ff9ecd;">
-                <h3 style="color: #ff9ecd;">🍭 SWEET</h3> <span class="subtitle">Tia lửa lãng mạn</span> <p>Nhớ cảm giác rung động của buổi hẹn đầu chứ? Hãy đắm chìm trong những lời ngọt ngào và những cái chạm lãng mạn!</p>
-            </div>
-            <div class="feature-card" style="border-top: 3px solid #ff0055;">
-                <h3 style="color: #ff0055;">🔥 HOT</h3> <span class="subtitle">Tăng nhiệt</span> <p>Ở đây có vẻ nóng lên rồi nhỉ? Chuẩn bị cho những câu hỏi khiến tim đập thình thịch nhé.</p>
-            </div>
-            <div class="feature-card" style="border-top: 3px solid #bd00ff;">
-                <h3 style="color: #bd00ff;">🌶️ SPICY</h3> <span class="subtitle">Ảo mộng đêm nay</span> <p>Đêm nay sẽ không ngủ đâu! Hãy giải phóng những khát khao thầm kín nhất của bạn.</p>
-            </div>
-             <div class="feature-card" style="border-top: 3px solid #ffd700;">
-                <h3 style="color: #ffd700;">🍽️ FULL COURSE</h3> <span class="subtitle">Trải nghiệm tối thượng</span> <p>Không thể quyết định? Tại sao không lấy tất cả! Hành trình trọn vẹn cùng Love Marble.</p>
-            </div>
-             <div class="feature-card" style="border-top: 3px solid #555;">
-                <h3 style="color: #aaa;">📦 PANDORA'S BOX</h3> <span class="subtitle">Bí mật nguy hiểm</span> <p>Vài sự thật lại rất cám dỗ... Bạn có dám mở chiếc hộp chứa những chủ đề cấm kỵ không?</p>
-            </div>
-             <div class="feature-card" style="border-top: 3px solid #fff;">
-                <h3 style="color: #fff;">💍 WEDDING QUIZ</h3> <span class="subtitle">Sẵn sàng cho mãi mãi</p> </span> <p>Từ tài chính, con cái đến giá trị sống—hãy làm bài kiểm tra mức độ hợp nhau thực tế này!</p>
-            </div>
-             <div class="feature-card" style="border-top: 3px solid #00ff9d;">
-                <h3 style="color: #00ff9d;">🏡 MARRIED PACK</h3> <span class="subtitle">Thắp lại ngọn lửa</span> <p>Phá vỡ thói quen và khám phá lại sự lãng mạn đã bỏ quên!</p>
-            </div>
-             <div class="feature-card" style="border-top: 3px solid #00f2ff;">
-                <h3 style="color: #00f2ff;">✈️ ROMANTIC GETAWAY</h3> <span class="subtitle">Những đêm khó quên</span> <p>Làm cho những đêm du lịch của bạn thêm gia vị bằng các nhiệm vụ lãng mạn.</p>
-            </div>
-             <div class="feature-card" style="border-top: 3px solid #ff3333;">
-                <h3 style="color: #ff3333;">⚡ ALL-ACTION PACK</h3> <span class="subtitle">Bớt lời lại, hành động đi!</span> <p>100% thử thách và nhiệm vụ đụng chạm. Bỏ qua mấy màn trò chuyện đi!</p>
-            </div>
-             <div class="feature-card" style="border-top: 3px solid #ff8800;">
-                <h3 style="color: #ff8800;">⚖️ WOULD YOU RATHER</h3> <span class="subtitle">Tùy chọn A hay Tùy chọn B?</span> <p>Bộ sưu tập những thẻ bài hóc búa. Châm ngòi cho những cuộc trò chuyện bất tận.</p>
-            </div>
-</div>
-</section>
-
-    <section id="download" class="download-section">
-        <h2 style="font-size: 2.5rem; margin-bottom: 20px; font-weight: 900;">Sẵn sàng chơi?</h2>
-        <p style="margin-bottom: 40px; color: var(--text-secondary); font-size: 1.1rem;">Có trên iOS & Android</p>
-        
-        <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 20px; align-items: center;">
-            
-            <a href="#" id="ios-link-btn" class="store-btn">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" alt="Tải trên App Store">
-            </a>
-    
-            <a href="#" id="android-link-btn" class="store-btn">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Nhận trên Google Play">
-            </a>
-    
-        </div>
-    </section>
-
-    <style>
-        .store-btn {
-            display: inline-block;
-            transition: transform 0.3s ease;
-            /* overflow: hidden;  <-- SVG는 자체 모양이 있어서 굳이 안 잘라도 됩니다 */
-        }
-        .store-btn:hover {
-            transform: scale(1.05);
-            filter: drop-shadow(0 0 15px rgba(255,255,255,0.3));
-        }
-        
-        .store-btn img {
-            height: 60px; /* 두 버튼 높이 강제 통일 */
-            width: auto;  /* 비율 유지 */
-            display: block; /* 하단 미세한 여백 제거 */
-        }
-    </style>
-
-    <footer>
-        <div class="lang-links">
-            <a href="./lovemarble.html">English</a>
-            <a href="./lovemarble_ko.html">한국어</a>
-            <a href="./lovemarble_ja.html">日本語</a>
-            <a href="./lovemarble_zh-TW.html">繁體中文</a>
-            <a href="./lovemarble_es-ES.html">Español (ES)</a>
-            <a href="./lovemarble_es-MX.html">Español (MX)</a>
-            <a href="./lovemarble_pt-BR.html">Português (BR)</a>
-            <a href="./lovemarble_fr.html">Français</a>
-            <a href="./lovemarble_de.html">Deutsch</a>
-            <a href="./lovemarble_it.html">Italiano</a>
-            <a href="./lovemarble_ru.html">Русский</a>
-            <a href="./lovemarble_tr.html">Türkçe</a>
-            <a href="./lovemarble_vi.html">Tiếng Việt</a>
-            <a href="./lovemarble_th.html">ไทย</a>
-            <a href="./lovemarble_id.html">Bahasa Indonesia</a>
-            <a href="./lovemarble_hi.html">हिन्दी</a>
-        </div>
-        &copy; 2026 TERRION Games. <br>
-        Phát triển: Ian & Zonk.
-    </footer>
-
-    <script>
-        // ========================================================
-        // [1] 링크 설정: 여기에 스토어 주소를 넣으세요!
-        // ========================================================
-        const LINK_CONFIG = {
-            // 예시: "https://apps.apple.com/app/id12345678"
-            ios: "https://apps.apple.com/app/id6758433860",     
-            
-            // 예시: "https://play.google.com/store/apps/details?id=com.terrion.lovemarble"
-            android: "https://play.google.com/store/apps/details?id=com.terriongames.lovemarble"  
-        };
-
-        // ========================================================
-        // [2] 이미지 설정: 파일명을 적으세요 (images 폴더 기준)
-        // ========================================================
-        const IMG_CONFIG = {
-            folder: "./images/vi/", 
-            banner: "banner.jpg",   
-            screenshots: [
-                "screen_01.jpg",
-                "screen_02.jpg",
-                "screen_03.jpg",
-                "screen_04.jpg",
-                "screen_05.jpg"
-            ]
-        };
-
-
-        // ========================================================
-        // [3] 시스템 로직 (PC 스크롤 + 링크 적용)
-        // ========================================================
-        
-        // 갤러리 스크롤 함수 (화살표 버튼용)
-        function scrollGallery(direction) {
-            const gallery = document.getElementById('screenshot-gallery');
-            const scrollAmount = 400; // 한 번 클릭할 때 스크롤되는 양
-            if (gallery) {
-                gallery.scrollBy({ left: direction * scrollAmount, behavior: 'smooth' });
-            }
-        }
-
-        document.addEventListener("DOMContentLoaded", () => {
-            
-            // --- A. 링크 적용 ---
-            const iosBtn = document.getElementById('ios-link-btn');
-            const androidBtn = document.getElementById('android-link-btn');
-            const heroBtn = document.getElementById('hero-down-btn');
-
-            if (LINK_CONFIG.ios !== "#") {
-                if(iosBtn) iosBtn.href = LINK_CONFIG.ios;
-                // 상단 Play Now 버튼은 iOS 우선 (원하면 android로 변경 가능)
-                //if(heroBtn) heroBtn.href = LINK_CONFIG.ios; 
-            }
-            if (LINK_CONFIG.android !== "#") {
-                if(androidBtn) androidBtn.href = LINK_CONFIG.android;
-            }
-
-            // --- B. 이미지 로드 (이전과 동일) ---
-            const bannerArea = document.getElementById('hero-banner-area');
-            if(bannerArea && IMG_CONFIG.banner) {
-                const img = document.createElement('img');
-                img.src = IMG_CONFIG.folder + IMG_CONFIG.banner;
-                img.className = 'fill-img';
-                img.alt = "Main Banner";
-                img.onload = () => img.classList.add('loaded');
-                bannerArea.appendChild(img);
-            }
-
-            const gallery = document.getElementById('screenshot-gallery');
-            if(gallery && IMG_CONFIG.screenshots.length > 0) {
-                IMG_CONFIG.screenshots.forEach((fileName, index) => {
-                    const itemDiv = document.createElement('div');
-                    itemDiv.className = 'screenshot-item';
-                    const img = document.createElement('img');
-                    img.src = IMG_CONFIG.folder + fileName;
-                    img.className = 'fill-img';
-                    img.alt = `Screenshot ${index + 1}`;
-                    img.onload = () => img.classList.add('loaded');
-                    img.onerror = () => {
-                        console.warn("이미지 로드 실패:", img.src);
-                        itemDiv.innerHTML = `<span class="alt-text">[ ${fileName} Not Found ]</span>`;
-                    };
-                    itemDiv.appendChild(img);
-                    gallery.appendChild(itemDiv);
-                });
-            }
-
-            // --- C. 안내 메시지 PC/Mobile 분기 ---
-            const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
-            const pcMsg = document.querySelector('.pc-msg');
-            const mobileMsg = document.querySelector('.mobile-msg');
-            
-            if(isMobile) {
-                if(pcMsg) pcMsg.style.display = 'none';
-            } else {
-                if(mobileMsg) mobileMsg.style.display = 'none';
-            }
-        });
-    </script>
+<body class="game" data-game="lovemarble">
+<header><div class="wrap top"><a class="brand" href="/" aria-label="Terrion Games home">
+    <img src="/assets/terrion.svg" alt="" width="42" height="42"><span>Terrion Games</span></a>
+    <nav><a href="/">Trang chủ</a><a href="#how">Cách chơi</a><a href="#preview">Ảnh trò chơi</a><a href="#packs">Gói thẻ</a></nav>
+    <details class="picker"><summary aria-label="Ngôn ngữ · Tiếng Việt"><svg aria-hidden="true" class="i i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span>Tiếng Việt</span><svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="popup"><a lang="en" hreflang="en" href="/lovemarble.html">English</a><a lang="ko" hreflang="ko" href="/lovemarble_ko.html">한국어</a><a lang="ja" hreflang="ja" href="/lovemarble_ja.html">日本語</a><a lang="zh-TW" hreflang="zh-TW" href="/lovemarble_zh-TW.html">繁體中文</a><a lang="es-ES" hreflang="es-ES" href="/lovemarble_es-ES.html">Español (ES)</a><a lang="es-MX" hreflang="es-MX" href="/lovemarble_es-MX.html">Español (MX)</a><a lang="pt-BR" hreflang="pt-BR" href="/lovemarble_pt-BR.html">Português (BR)</a><a lang="fr" hreflang="fr" href="/lovemarble_fr.html">Français</a><a lang="de" hreflang="de" href="/lovemarble_de.html">Deutsch</a><a lang="it" hreflang="it" href="/lovemarble_it.html">Italiano</a><a lang="ru" hreflang="ru" href="/lovemarble_ru.html">Русский</a><a lang="tr" hreflang="tr" href="/lovemarble_tr.html">Türkçe</a><a lang="vi" hreflang="vi" href="/lovemarble_vi.html" aria-current="page">Tiếng Việt</a><a lang="th" hreflang="th" href="/lovemarble_th.html">ไทย</a><a lang="id" hreflang="id" href="/lovemarble_id.html">Bahasa Indonesia</a><a lang="hi" hreflang="hi" href="/lovemarble_hi.html">हिन्दी</a></div></details>
+    <details class="small-nav"><summary aria-label="Love Marble Trang chủ"><svg aria-hidden="true" class="i i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary><div class="popup"><a href="/">Trang chủ</a><a href="#how">Cách chơi</a><a href="#preview">Ảnh trò chơi</a><a href="#packs">Gói thẻ</a></div></details>
+    </div></header>
+<main><section class="hero" id="download">
+    <img class="world" src="/assets/marble-night.webp" fetchpriority="high" alt="">
+    <div class="wrap"><div class="copy"><div class="specs"><span><svg aria-hidden="true" class="i i-two" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="3.4"/><path d="M2 20v-1a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v1M16 4a3.5 3.5 0 0 1 0 6.6M18 14q4 1 4 6"/></svg>2 người chơi</span><span><svg aria-hidden="true" class="i i-one" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18.5h2"/></svg>1 điện thoại</span><span><svg aria-hidden="true" class="i i-offline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 3 18 18M2 8a16 16 0 0 1 3.1-2M9.5 4a16 16 0 0 1 12.5 4M5 12a10 10 0 0 1 4-2.4M15 9.5q2 .6 4 2.5M8 16a6 6 0 0 1 7.8 0M12 20h.01"/></svg>Ngoại tuyến</span></div>
+    <h1 class="game-name">Love <span>Marble</span></h1>
+    <p class="pitch">Love Marble là board game dành cho các cặp đôi, cho phép hai bạn chơi cùng nhau trên một điện thoại mà không cần mạng. Hãy lần lượt tung xúc xắc để trả lời câu hỏi hoặc thực hiện thử thách.</p>
+    <div class="stores"><a href="https://apps.apple.com/app/id6758433860" data-game="lovemarble" data-store="ios" data-slot="hero" aria-label="Love Marble · App Store"><img src="/assets/app-store.svg" width="162" height="48" alt="App Store"></a><a href="https://play.google.com/store/apps/details?id=com.terriongames.lovemarble" data-game="lovemarble" data-store="android" data-slot="hero" aria-label="Love Marble · Google Play"><img src="/assets/google-play.svg" width="162" height="48" alt="Google Play"></a></div><p class="price">Tải miễn phí · Có tùy chọn mua trong ứng dụng</p></div></div></section><section class="wrap how" id="how"><h2><svg aria-hidden="true" class="i i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" fill="currentColor" d="M10 1C8.8 8.4 8 9.8 1 11.7c7.5 1.7 8.1 3.1 9 11.3 1.4-8.3 2.5-9.5 9-11.3C12.3 10 11.1 8.4 10 1Zm10 0c-.5 3-.9 3.4-3.7 4 2.6.6 3.3 1.3 3.7 4 .4-2.7.9-3.4 4-4-3.1-.6-3.6-1-4-4Z"/></svg>Cách chơi</h2><ol><li>Ngồi cạnh nhau và nhập biệt danh của mỗi người.</li><li>Lần lượt tung xúc xắc. Tùy vào ô dừng chân, bạn sẽ nhận được thẻ câu hỏi, thử thách hoặc phần thưởng.</li><li>Hãy giữ những trái tim của mình. Ai đi hết hai vòng bàn cờ trước sẽ thắng.</li></ol></section><section class="wrap preview" id="preview"><div class="bar"><h2>Ảnh trò chơi</h2><div class="controls" hidden><button class="circle" data-slide="prev" aria-label="Trước"><svg aria-hidden="true" class="i i-prev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><button class="circle" data-slide="next" aria-label="Tiếp"><svg aria-hidden="true" class="i i-next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div></div>
+        <div class="slides"><a href="/images/vi/screen_01.jpg"><img src="/images/vi/screen_01.jpg" alt="Ảnh trò chơi 1" loading="lazy" width="2796" height="1290"></a><a href="/images/vi/screen_02.jpg"><img src="/images/vi/screen_02.jpg" alt="Ảnh trò chơi 2" loading="lazy" width="2796" height="1290"></a><a href="/images/vi/screen_03.jpg"><img src="/images/vi/screen_03.jpg" alt="Ảnh trò chơi 3" loading="lazy" width="2796" height="1290"></a><a href="/images/vi/screen_04.jpg"><img src="/images/vi/screen_04.jpg" alt="Ảnh trò chơi 4" loading="lazy" width="2796" height="1290"></a><a href="/images/vi/screen_05.jpg"><img src="/images/vi/screen_05.jpg" alt="Ảnh trò chơi 5" loading="lazy" width="2796" height="1290"></a></div><dialog class="lightbox" aria-label="Ảnh trò chơi"><button class="circle close" data-close aria-label="Đóng"><svg aria-hidden="true" class="i i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M6 18 18 6"/></svg></button><img alt=""><button class="circle" data-slide="prev" aria-label="Trước"><svg aria-hidden="true" class="i i-prev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><button class="circle" data-slide="next" aria-label="Tiếp"><svg aria-hidden="true" class="i i-next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></dialog></section><section class="wrap packs" id="packs"><h2>Gói thẻ</h2><div><details><summary>Sweet<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Mở đầu buổi hẹn đầu tiên bằng những câu hỏi nhẹ nhàng pha chút lãng mạn.</p></details><details><summary>Hot<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Thử tán tỉnh nhau bằng những câu hỏi táo bạo hơn một chút.</p></details><details><summary>Spicy<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Những câu hỏi này dành cho các cặp đôi trưởng thành muốn chia sẻ những sở thích riêng tư nhất.</p></details><details><summary>Full Course<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Xen kẽ các câu hỏi và thử thách với nhiều sắc thái khác nhau tùy tâm trạng.</p></details><details><summary>Pandora’s Box<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Cùng trò chuyện về những điều khó mở lời trong chuyện tình cảm.</p></details><details><summary>Wedding Quiz<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Trước khi kết hôn, hãy cùng nói về tiền bạc, gia đình và những giá trị mỗi người coi trọng.</p></details><details><summary>Married Pack<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Nhìn lại những điều quen thuộc trong cuộc sống vợ chồng dưới một góc nhìn mới.</p></details><details><summary>Romantic Getaway<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Cùng nhau thực hiện các thử thách khi khám phá điểm đến trong chuyến đi.</p></details><details><summary>All-Action<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Với những thử thách này, cả hai sẽ làm nhiều hơn nói.</p></details><details><summary>Would You Rather<svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Mỗi người chọn một trong hai phương án rồi chia sẻ lý do với nhau.</p></details></div></section><section class="wrap bottom"><h2>Love Marble · Tải xuống</h2><div class="stores"><a href="https://apps.apple.com/app/id6758433860" data-game="lovemarble" data-store="ios" data-slot="footer" aria-label="Love Marble · App Store"><img src="/assets/app-store.svg" width="162" height="48" alt="App Store"></a><a href="https://play.google.com/store/apps/details?id=com.terriongames.lovemarble" data-game="lovemarble" data-store="android" data-slot="footer" aria-label="Love Marble · Google Play"><img src="/assets/google-play.svg" width="162" height="48" alt="Google Play"></a></div><p class="price">Tải miễn phí · Có tùy chọn mua trong ứng dụng</p></section></main>
+<footer><div class="wrap foot"><a class="brand" href="/" aria-label="Terrion Games home">
+    <img src="/assets/terrion.svg" alt="" width="42" height="42"><span>Terrion Games</span></a>
+    <a href="mailto:contact@terriongames.com">contact@terriongames.com</a>
+    <a href="/privacy.html">Chính sách quyền riêng tư</a>
+    <small>© 2026 Terrion Games · Cheonan, South Korea</small>
+    </div></footer>
 </body>
 </html>

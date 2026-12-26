@@ -39,7 +39,8 @@ def local_name(game,lang):
     return game.get('localNames',{}).get(lang,game['name'])
 
 def screens(game,lang):
-    return [game['screenshots'].format(locale=lang,n=i) for i in range(1,game.get('screenCount',0)+1)]
+    order=game.get('screenOrder',range(1,game.get('screenCount',0)+1))
+    return [game['screenshots'].format(locale=lang,n=i) for i in order]
 
 def tag(text):
     # JSON intended for a script element must not be able to close the element.
@@ -62,6 +63,7 @@ def app(game,lang):
     return data
 
 ICONS={
+ 'gallery':'<rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="9" cy="9" r="2"/><path d="m4 18 4-4 3 3 5-6 5 6"/>',
  'globe':'<circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/>',
  'down':'<path d="m6 9 6 6 6-6"/>',
  'arrow':'<path d="M4 12h16m-7-7 7 7-7 7"/>',
@@ -92,7 +94,7 @@ def header(lang,kind,game,alts):
                ((root(lang) if kind!='game' else dest)+'#faq',h['faq'])]
     else:
         links=[('/',t['back']),('#how',t['how'])]
-        if game.get('screenCount'): links.append(('#preview',t['gallery']))
+        if screens(game,lang): links.append(('#preview',t['gallery']))
         if game.get('packs'): links.append(('#packs',t['packs']))
     if kind=='game' and not game['locales'][lang].get('faq'):
         links=[link for link in links if not link[0].endswith('#faq')]
@@ -117,7 +119,7 @@ def footer(lang,game):
 def stores(game,lang,where):
     links=''
     for store,file,name in [('ios','app-store','App Store'),('android','google-play','Google Play')]:
-        links+=f'<a href="{e(game[store])}" data-game="{game['id']}" data-store="{store}" data-slot="{where}" aria-label="{e(local_name(game,lang))} · {name}"><img src="/assets/{file}.svg" width="162" height="48" alt="{name}"></a>'
+        links+=f'<a href="{e(game[store])}" data-game="{game["id"]}" data-store="{store}" data-slot="{where}" aria-label="{e(local_name(game,lang))} · {name}"><img src="/assets/{file}.svg" width="162" height="48" alt="{name}"></a>'
     return f'<div class="stores">{links}</div><p class="price">{e(game["locales"][lang]["price"])}</p>'
 
 def hero(game,lang,kind):
@@ -126,12 +128,20 @@ def hero(game,lang,kind):
     first,gap,last=name.partition(' ')
     intro=t.get('pitch',t['intro']) if kind=='home' else t['intro']
     specs=''.join(f'<span>{icon(k)}{e(t[k])}</span>' for k in ('two','one','offline') if t.get(k))
+    artwork=f'<img src="{game["art"]}" fetchpriority="high" alt="">'
+    if game.get('artLayers'):
+        layers=''.join(f'<img class="die die-{i}" src="{e(src)}" width="420" height="420" alt="">' for i,src in enumerate(game['artLayers']))
+        artwork=f'<div class="scene">{artwork}{layers}</div>'
+    shortcut=''
+    if screens(game,lang):
+        label=home.get(lang,{}).get('seeScreens',ui[lang]['gallery'])
+        shortcut=f'<a class="shotlink" href="#preview" data-screens="hero">{icon("gallery")}{e(label)}</a>'
     return f'''<section class="hero" id="download">
-    <img class="world" src="{game['art']}" fetchpriority="high" alt="">
+    <div class="world" aria-hidden="true">{artwork}</div>
     <div class="wrap"><div class="copy"><div class="specs">{specs}</div>
     <h1 class="game-name">{first}{gap}<span>{last}</span></h1>
     <p class="pitch">{e(intro)}</p>
-    {stores(game,lang,'hero')}</div></div></section>'''
+    {stores(game,lang,'hero')}{shortcut}</div></div></section>'''
 
 def faq(game,lang):
     questions=game['locales'][lang].get('faq',[])
@@ -167,37 +177,58 @@ def ideas(lang,current=None):
     <div class="stories">{''.join(cards)}</div></section>'''
 
 def promo(game,lang,description,slot):
-    return f'''<section class="promo"><img src="{game['icon']}" width="78" height="78" loading="lazy" alt="">
-    <div><a class="more" href="{game_url(game,lang)}">{e(local_name(game,lang))}{icon('arrow')}</a>
-    <p>{e(description)}</p>{stores(game,lang,slot)}</div></section>'''
+    url=game_url(game,lang)
+    preview=''
+    thumb=game.get('previewThumbs',{}).get(lang)
+    if thumb:
+        preview=f'''<a class="board" href="{url}#preview" data-screens="{slot}">
+        <img src="{e(thumb)}" width="1100" height="508" alt="{e(home[lang]['galleryAlt'][0])}" loading="lazy">
+        <span>{icon('gallery')}{e(home[lang]['seeScreens'])}</span></a>'''
+    anchor=' id="game-card"' if slot=='guide' else ''
+    return f'''<section class="promo"{anchor}>
+    <div><a class="more" href="{url}"><img src="{game['icon']}" width="52" height="52" loading="lazy" alt="">
+    {e(local_name(game,lang))}</a><p>{e(description)}</p></div>
+    {preview}<div class="get">{stores(game,lang,slot)}</div></section>'''
 
 def homepage(lang):
     game=featured
     other=''.join(promo(g,lang,g['locales'][lang]['intro'],'catalog') for g in games[1:])
     extras=f'<section class="wrap extra"><h2>{home[lang]["moreGames"]}</h2>{other}</section>' if other else ''
-    return (hero(game,lang,'home')+extras+ideas(lang)+
-            f'<section class="wrap learn"><h2>{e(local_name(game,lang))}</h2><p>{e(game["locales"][lang]["intro"])}</p><a class="primary" href="{game_url(game,lang)}">{home[lang]["detail"]}{icon("arrow")}</a></section>'+
-            faq(game,lang))
+    return hero(game,lang,'home')+extras+gallery(game,lang,True)+ideas(lang)+faq(game,lang)
+
+def gallery(game,lang,on_home=False):
+    t=ui[lang]
+    shots=screens(game,lang)
+    if not shots: return ''
+    alts=home.get(lang,{}).get('galleryAlt',[]) if game['id']=='lovemarble' else []
+    images=''
+    for i,url in enumerate(shots):
+        thumb=game.get('previewThumbs',{}).get(lang) if i==0 else None
+        source=f'<source media="(max-width: 760px)" srcset="{e(thumb)}">' if thumb else ''
+        alt=alts[i] if i<len(alts) else t['gallery']+' '+str(i+1)
+        images+=f'<a href="{url}" data-screens="slide-{i+1}"><picture>{source}<img src="{url}" alt="{e(alt)}" loading="lazy" width="2796" height="1290"></picture></a>'
+    buttons=''.join(f'<button class="circle" data-slide="{d}" aria-label="{e(t[d])}">{icon(d)}</button>' for d in ('prev','next'))
+    detail=f'<a class="detail" href="{game_url(game,lang)}">{e(home[lang]["detail"])}</a>' if on_home else ''
+    return f'''<section class="wrap preview" id="preview"><div class="bar"><h2>{e(t["gallery"])}</h2><div class="controls" hidden>{buttons}</div></div>
+    <div class="slides">{images}</div>{detail}<dialog class="lightbox" aria-label="{e(t['gallery'])}"><button class="circle close" data-close aria-label="{e(t["close"])}">{icon("close")}</button><img alt="">{buttons}</dialog></section>'''
 
 def gamepage(game,lang):
     t=ui[lang]
     c=game['locales'][lang]
     how=''.join(f'<li>{e(step)}</li>' for step in c['steps'])
     body=hero(game,lang,'game')+f'<section class="wrap how" id="how"><h2>{icon("star")}{e(t["how"])}</h2><ol>{how}</ol></section>'
-    shots=screens(game,lang)
-    if shots:
-        alts=home[lang].get('galleryAlt',[]) if lang in home and game['id']=='lovemarble' else []
-        images=''.join(f'<a href="{url}"><img src="{url}" alt="{e(alts[i] if i<len(alts) else t["gallery"]+" "+str(i+1))}" loading="lazy" width="2796" height="1290"></a>' for i,url in enumerate(shots))
-        buttons=''.join(f'<button class="circle" data-slide="{d}" aria-label="{e(t[d])}">{icon(d)}</button>' for d in ('prev','next'))
-        body+=f'''<section class="wrap preview" id="preview"><div class="bar"><h2>{e(t["gallery"])}</h2><div class="controls" hidden>{buttons}</div></div>
-        <div class="slides">{images}</div><dialog class="lightbox" aria-label="{e(t['gallery'])}"><button class="circle close" data-close aria-label="{e(t["close"])}">{icon("close")}</button><img alt="">{buttons}</dialog></section>'''
+    body+=gallery(game,lang)
     if game.get('packs'):
         packs=game.get('localPacks',{}).get(lang,game['packs'])
-        details=''.join(f'<details><summary>{e(name)}{icon("down")}</summary><p>{e(desc)}</p></details>' for name,desc in zip(packs,c['packDescriptions'],strict=True))
+        symbols=game.get('packIcons',['']*len(packs))
+        details=''.join(f'<details><summary><span><span aria-hidden="true">{e(symbol)}</span> {e(name)}</span>{icon("down")}</summary><p>{e(desc)}</p></details>' for name,desc,symbol in zip(packs,c['packDescriptions'],symbols,strict=True))
         body+=f'<section class="wrap packs" id="packs"><h2>{e(t["packs"])}</h2><div>{details}</div></section>'
     body+=faq(game,lang)
     if lang in home: body+=ideas(lang)
-    return body+f'<section class="wrap bottom"><h2>{e(local_name(game,lang))} · {e(t["download"])}</h2>{stores(game,lang,"footer")}</section>'
+    banner=''
+    if game.get('banner'):
+        banner=f'<img class="neon" src="{e(game["banner"].format(locale=lang))}" alt="" width="2796" height="1290" loading="lazy">'
+    return body+f'<section class="wrap bottom">{banner}<h2>{e(local_name(game,lang))} · {e(t["download"])}</h2>{stores(game,lang,"footer")}</section>'
 
 def article(g,lang):
     c=g[lang]

@@ -208,6 +208,21 @@ def run():
             require(any(s.get('src') == '/assets/site.js' for s in p.tags['script']), 'Missing site.js')
             for image in p.tags['img']:
                 require('alt' in image, 'Missing alt')
+            for source in p.tags['source']:
+                for candidate in source.get('srcset','').split(','):
+                    if candidate.strip():
+                        disk_path(urljoin(url,candidate.strip().split()[0]))
+            if game['id']=='lovemarble':
+                media = [img.get('src','') for img in p.tags['img']]
+                require(not any(s.endswith('/screen_01.jpg') for s in media), 'Retired die artwork')
+                if kind=='guide':
+                    require('game-card' in p.ids and f'/assets/board-{lang}.webp' in media,
+                            'Missing guide preview')
+                else:
+                    require('preview' in p.ids and f'/images/{lang}/screen_02.jpg' in media,
+                            'Missing board preview')
+                    require(all(f'/assets/die-{side}.webp' in media for side in ['upper','lower']),
+                            'Missing die layer')
             for tag, attr in [('a','href'), ('link','href'), ('img','src'), ('script','src')]:
                 for item in p.tags[tag]:
                     if attr not in item and tag in ('script','img'):

@@ -38,6 +38,8 @@ function analytics() {
         { ...params, app_name: link.dataset.game, link_placement: link.dataset.slot, transport_type: 'beacon' });
     }
     if (event.target.closest('[data-draw]')) gtag('event', 'draw_question', params);
+    const screens = event.target.closest('[data-screens]');
+    if (screens) gtag('event', 'game_preview_click', { ...params, link_placement: screens.dataset.screens });
   });
 }
 

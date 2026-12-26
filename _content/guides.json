@@ -35,7 +35,7 @@
           ]
         }
       ],
-      "fit": "If you’d like the next round ready-made, Love Marble is a board game for two people sharing one phone. Roll the dice for questions and challenges you can play offline together. You’ll need a connection to install it or make an optional purchase."
+      "fit": "Turn your couch date into a board game. Share one phone and take turns rolling for questions and challenges."
     },
     "ko": {
       "label": "집 데이트",
@@ -71,7 +71,7 @@
           ]
         }
       ],
-      "fit": "다음엔 질문을 직접 준비하지 않고 놀고 싶다면 휴대폰 한 대로 둘이 즐기는 보드게임 러브마블을 해 보세요. 마주 앉아 주사위를 굴리고 질문과 미션을 오프라인으로 즐길 수 있어요. 앱 설치와 인앱 구매에는 인터넷 연결이 필요하며 구매는 선택 사항이에요."
+      "fit": "소파에 앉아 한 판 더 할까요? 휴대폰 한 대로 번갈아 주사위를 굴리면 질문과 미션이 나와요."
     },
     "image": "/assets/date-0.webp",
     "game": "lovemarble"
@@ -121,7 +121,7 @@
           ]
         }
       ],
-      "fit": "Want a game to decide whose turn it is? Love Marble gives two people sharing a phone a board to race around, with dice, questions and challenges along the way. Play together offline after installing the app, and connect to the internet for downloads or optional purchases."
+      "fit": "Who answers next? Take turns rolling on one phone. The square you land on gives you a question or a challenge."
     },
     "ko": {
       "label": "커플 질문",
@@ -166,7 +166,7 @@
           ]
         }
       ],
-      "fit": "누가 먼저 답할지 게임으로 정해 보고 싶다면 러브마블을 즐겨 보세요. 둘이 마주 앉아 휴대폰 한 대로 주사위를 굴리고, 보드 위를 달리며 질문과 미션을 만나는 게임이에요. 설치 후에는 오프라인으로 플레이할 수 있고, 앱을 내려받거나 선택 상품을 구매할 때는 인터넷 연결이 필요해요."
+      "fit": "다음엔 누가 답할까요? 휴대폰 한 대로 번갈아 주사위를 굴려요. 도착한 칸에서 질문이나 미션을 만나요."
     },
     "image": "/assets/date-1.webp",
     "game": "lovemarble"
@@ -207,7 +207,7 @@
           ]
         }
       ],
-      "fit": "For a longer game when you can talk comfortably, install Love Marble before you leave. Two people share one phone, rolling dice and taking on questions and challenges offline. Downloads and optional purchases need internet access, so save those for a connected stop."
+      "fit": "Download Love Marble before you leave. Back at your hotel, share one phone and play offline, even without Wi-Fi."
     },
     "ko": {
       "label": "여행 게임",
@@ -243,7 +243,7 @@
           ]
         }
       ],
-      "fit": "숙소처럼 편하게 대화할 수 있는 곳에서 조금 더 길게 놀고 싶다면 출발 전에 러브마블을 설치해 두세요. 휴대폰 한 대를 사이에 두고 둘이 주사위를 굴리며 질문과 미션을 오프라인으로 즐길 수 있어요. 설치와 선택 상품 구매에는 인터넷 연결이 필요해요."
+      "fit": "여행 전에 미리 설치해 두세요. 숙소에서 인터넷이 끊겨도 휴대폰 한 대로 둘이 보드게임을 즐길 수 있어요."
     },
     "image": "/assets/date-2.webp",
     "game": "lovemarble"

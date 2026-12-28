@@ -270,7 +270,19 @@ def render(lang,kind,game,alts,title,description,body,image):
         page['mainEntity']={'@id':entity['@id']}
         if kind=='home' and len(games)>1:
             page['mentions']=[app(other,lang) for other in games[1:]]
+    if kind!='home':
+        # Mirror the routes in the header, including the English home fallback.
+        trail={'@type':'BreadcrumbList','@id':canonical+'#breadcrumb','itemListElement':[
+            {'@type':'ListItem','position':1,'name':ORG['name'],'item':ORIGIN+root(lang)},
+            {'@type':'ListItem','position':2,'name':local_name(game,lang) if kind=='game' else title,
+             'item':canonical}]}
+        graph.append(trail)
+        page['breadcrumb']={'@id':trail['@id']}
     graph.append(page)
+    # Use the actual localized banner for sharing. The in-page hero is a composite.
+    if kind=='game' and game.get('banner'):
+        image=game['banner'].format(locale=lang)
+        check((ROOT/image.lstrip('/')).is_file(),'Missing '+image)
     alternates='\n'.join(f'<link rel="alternate" hreflang="{l}" href="{ORIGIN+p}">' for l,p in {**alts,'x-default':alts['en']}.items())
     escaped=e(title)+' | Terrion Games' if kind!='home' else e(title)
     put(path,f'''<!doctype html>
@@ -293,7 +305,12 @@ def render(lang,kind,game,alts,title,description,body,image):
 <meta property="og:description" content="{e(description)}">
 <meta property="og:url" content="{canonical}">
 <meta property="og:image" content="{ORIGIN+image}">
+<meta property="og:image:alt" content="{e(title)}">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{escaped}">
+<meta name="twitter:description" content="{e(description)}">
+<meta name="twitter:image" content="{ORIGIN+image}">
+<meta name="twitter:image:alt" content="{e(title)}">
 <link rel="preload" href="/assets/fredoka.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script type="application/ld+json">{tag({'@context':'https://schema.org','@graph':graph})}</script>
@@ -329,7 +346,7 @@ def build():
         info=game['locales']['en']
         lines.extend([f"### [{game['name']}]({entry['url']})", '', info['intro'],info['price']+'.',
                       *game['limitations'], '',f"- [App Store]({game['ios']})",f"- [Google Play]({game['android']})",
-                      f"- [한국어]({ORIGIN+alts['ko']})",''])
+                      *[f"- [{ui[l]['name']}]({ORIGIN+p})" for l,p in alts.items() if l!='en'],''])
     lines+=['## Guides','']
     for lang,h in home.items():
         render(lang,'home',featured,{l:root(l) for l in home},h['title'],h['description'],homepage(lang),featured['art'])

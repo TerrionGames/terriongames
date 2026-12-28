@@ -16,6 +16,20 @@ Install before going offline. Purchases and restores require a connection.
 - [App Store](https://apps.apple.com/app/id6758433860)
 - [Google Play](https://play.google.com/store/apps/details?id=com.terriongames.lovemarble)
 - [한국어](https://terriongames.com/lovemarble_ko.html)
+- [日本語](https://terriongames.com/lovemarble_ja.html)
+- [繁體中文](https://terriongames.com/lovemarble_zh-TW.html)
+- [Español (ES)](https://terriongames.com/lovemarble_es-ES.html)
+- [Español (MX)](https://terriongames.com/lovemarble_es-MX.html)
+- [Português (BR)](https://terriongames.com/lovemarble_pt-BR.html)
+- [Français](https://terriongames.com/lovemarble_fr.html)
+- [Deutsch](https://terriongames.com/lovemarble_de.html)
+- [Italiano](https://terriongames.com/lovemarble_it.html)
+- [Русский](https://terriongames.com/lovemarble_ru.html)
+- [Türkçe](https://terriongames.com/lovemarble_tr.html)
+- [Tiếng Việt](https://terriongames.com/lovemarble_vi.html)
+- [ไทย](https://terriongames.com/lovemarble_th.html)
+- [Bahasa Indonesia](https://terriongames.com/lovemarble_id.html)
+- [हिन्दी](https://terriongames.com/lovemarble_hi.html)
 
 ## Guides
 

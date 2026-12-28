@@ -98,6 +98,9 @@ class Page(HTMLParser):
         require(meta['og:url'] == [self.url], 'OG URL')
         require(len(meta['og:image']) == 1 and meta['og:image'][0].startswith(BASE+'/'), 'OG image')
         disk_path(meta['og:image'][0])
+        for field in ('title','description','image','image:alt'):
+            require(meta['twitter:'+field]==meta['og:'+field] and meta['og:'+field][0].strip(),
+                    'Missing or mismatched sharing metadata: '+field)
         require('noindex' not in str(meta['robots']).lower() and 'nosnippet' not in str(meta['robots']).lower(),
                 'Restricted indexing')
         return meta['description'][0]
@@ -113,6 +116,13 @@ class Page(HTMLParser):
                 and page['description'] == desc, 'WebPage metadata')
         site = nodes[page['isPartOf']['@id']]
         org = nodes[site['publisher']['@id']]
+        if kind!='home':
+            crumbs=nodes[page['breadcrumb']['@id']]
+            items=crumbs['itemListElement']
+            require(crumbs['@type']=='BreadcrumbList' and [row['position'] for row in items]==[1,2]
+                    and all(row['@type']=='ListItem' and row['name'].strip() for row in items)
+                    and items[0]['item']==BASE+('/ko/' if lang=='ko' else '/')
+                    and items[1]['item']==self.url, 'Breadcrumb route')
         require(site['@type'] == 'WebSite' and org['@type'] == 'Organization'
                 and org['name'] == 'Terrion Games', 'Publisher')
         entity = nodes[page['mainEntity']['@id']]
@@ -192,7 +202,8 @@ def run():
     llms = set(re.findall(r'\]\((https?://[^)]+)\)', read('llms.txt')))
     required = {BASE+'/games.json'} | {g['url'] for g in guides}
     for game in games.values():
-        required.update((game['url'], game['ios'], game['android'], game['localizedPages']['ko']['url']))
+        required.update((game['url'], game['ios'], game['android']))
+        required.update(v['url'] for v in game['localizedPages'].values())
     require(required <= llms, f'Missing llms.txt links {required-llms}')
     for link in llms:
         if link.startswith(BASE+'/'):
@@ -204,6 +215,9 @@ def run():
         try:
             desc = p.check_head(lang, alts)
             p.check_schema(lang, game, kind, desc)
+            if kind=='game' and game['id']=='lovemarble':
+                require(any(m.get('property')=='og:image' and m['content']==f'{BASE}/images/{lang}/banner.jpg'
+                            for m in p.tags['meta']), 'Localized banner missing')
             require(p.tags['body'][0]['data-game'] == game['id'], 'Game identifier')
             require(any(s.get('src') == '/assets/site.js' for s in p.tags['script']), 'Missing site.js')
             for image in p.tags['img']:
